@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-11-30 Mon 17:06 -->
+<!-- 2026-12-02 Wed 09:35 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Introduction to Molecular Computing using Quantum-dot Cellular Automata</title>
@@ -372,7 +372,7 @@ dimensional vector:
 </p>
 
 \begin{equation}
-\label{org7946160}
+\label{org03ab300}
 \left|0\right>\leftrightarrow\begin{bmatrix}1\\
 0
 \end{bmatrix}\qquad\text{and}\qquad\left|1\right>\leftrightarrow\begin{bmatrix}0\\
@@ -410,7 +410,7 @@ making a weighted sum of the classical basis states:
 </p>
 
 \begin{equation}
-\label{orgf48ab35}
+\label{org850b3a8}
 \left|\psi\right>=c_{0}\left|0\right>+c_{1}\left|1\right>
 \end{equation}
 <ul class="org-ul">
@@ -452,7 +452,7 @@ to unity:
 </p>
 
 \begin{equation}
-\label{orge295cd2}
+\label{orgd0d6c55}
 \left|c_{0}\right|^{2}+\left|c_{1}\right|^{2}=1
 \end{equation}
 <ul class="org-ul">
@@ -468,7 +468,7 @@ representation, \(\vec{\psi}\) (sometimes, I also use
 </p>
 
 \begin{equation}
-\label{orgb5cb065}
+\label{org310d612}
 \left|\psi\right>=c_{0}\left|0\right>+c_{1}\left|1\right>\qquad\leftrightarrow\qquad\vec{\psi}=c_{0}\begin{bmatrix}1\\
 0
 \end{bmatrix}+c_{1}\begin{bmatrix}0\\
@@ -619,7 +619,7 @@ the rules of linear algebra
 </p>
 
 \begin{equation}
-\label{org26d31da}
+\label{org10990c0}
 \begin{aligned}
 \braket{\chi|\psi} & =\left(\ket{\chi}\right)^{\dagger}\ket{\psi}=\left[\begin{array}{cc}
 x_{0}^{\ast} & x_{1}^{\ast}\end{array}\right]\left[\begin{array}{c}
@@ -674,7 +674,7 @@ to write the normalization condition is
 </p>
 
 \begin{equation}
-\label{org38939dc}
+\label{org204bdc3}
 \braket{\psi|\psi}=1
 \end{equation}</li>
 <li><p>
@@ -709,7 +709,7 @@ of \(\ket{\psi}\)</li>
 <div id="outline-container-normalization" class="outline-4">
 <h4 id="normalization"><span class="section-number-4">2.4.1.</span> Normalization</h4>
 <div class="outline-text-4" id="text-normalization">
-<div class="note" id="orgc48971b">
+<div class="note" id="org95b9da6">
 <p>
 <b>Execrise 2.1</b>
 Find \(\braket{0|0}\) and \(\braket{1|1}\).
@@ -832,7 +832,7 @@ and it satisfies the following:
 </p>
 
 \begin{equation}
-\label{org2ee46c8}
+\label{orga79d150}
 \braket{\psi|\psi}=\sqrt{\braket{\psi|\psi}}=1\qquad(\text{normalization})
 \end{equation}
 <p>
@@ -842,7 +842,7 @@ Thus, we have seen above that the computational basis states
 <ul class="org-ul">
 <li>We need quantum states to be <b>normalized</b> (i.e., they <b><span class="underline">must</span></b>
 satisfy Equation
-\eqref{org2ee46c8} in order to
+\eqref{orga79d150} in order to
 have a probabilistic interpretation of their amplitudes</li>
 </ul></li>
 <li>Any wave function \(\ket{\psi}\) with \(0<\braket{\psi|\psi}<\infty\)
@@ -856,7 +856,7 @@ length, \(\sqrt{\braket{\psi|\psi}}\):
 </p>
 
 \begin{equation}
-\label{org06784e6}
+\label{org3f11507}
 \ket{\psi^{\prime}}=\frac{\ket{\psi}}{\sqrt{\braket{\psi|\psi}}}
 \end{equation}</li>
 </ul></li>
@@ -866,7 +866,7 @@ length, \(\sqrt{\braket{\psi|\psi}}\):
 <div id="outline-container-orthogonality" class="outline-4">
 <h4 id="orthogonality"><span class="section-number-4">2.4.2.</span> Orthogonality</h4>
 <div class="outline-text-4" id="text-orthogonality">
-<div class="note" id="org415f4b8">
+<div class="note" id="org8cec6e3">
 <p>
 <b>Execrise 2.2</b>
 Find \(\braket{0|1}\) and \(\braket{1|0}\).
@@ -931,7 +931,7 @@ inner product, they are said to be orthogonal, and they satisfy
 </p>
 
 \begin{equation}
-\label{orgb8ee5c1}
+\label{org9d4023b}
 \braket{\psi|\chi}=\braket{\chi|\psi}=0\qquad(\text{orthogonality})
 \end{equation}
 <ul class="org-ul">
@@ -974,14 +974,14 @@ The general operator \(\mathbf{O}\) transforms a quantum state
 Explicitly, this is
 </p>
 \begin{equation}
-\label{orgb6a5ce8}
+\label{org652a540}
 \mathbf{X}\ket{0}=\ket{1}\qquad\text{and}\qquad\mathbf{X}\ket{1}=\ket{0}
 \end{equation}</li>
 </ul></li>
 <li>In the linear algebraic world, a matrix is used to transform vectors,
 just as operators transform kets</li>
 <li>If we continue to use the state-to-vector assignments of Equation
-\eqref{org7946160}, we have
+\eqref{org03ab300}, we have
 chosen to work in the computational basis.</li>
 </ul>
 </div>
@@ -995,7 +995,7 @@ chosen to work in the computational basis.</li>
 <div class="outline-text-4" id="text-matrix-columns">
 <ul class="org-ul">
 <li>Since we've made the state-to-vector assignments as in Equation
-\eqref{org7946160}, we can find the
+\eqref{org03ab300}, we can find the
 matrix representation of an operator in the basis
 \(\left\{ \ket{0},\ket{1}\right\}\)</li>
 <li>We may use a fact from linear algebra to find the matrix
@@ -1030,7 +1030,7 @@ matrix \(M\)
 </p>
 
 \begin{equation}
-\label{orgef965ca}
+\label{orgcf56dc7}
 M\vec{e}_{k}=k\text{-th colum of }M
 \end{equation}
 <ul class="org-ul">
@@ -1038,7 +1038,7 @@ M\vec{e}_{k}=k\text{-th colum of }M
 Example: let
 </p>
 \begin{equation}
-\label{org2dba47f}
+\label{orgf3f3bc9}
 M=\left[\begin{array}{ccc}
 a & b & c\\
 d & e & f\\
@@ -1075,7 +1075,7 @@ i
 </ul></li>
 </ul></li>
 </ul>
-<div class="note" id="orgbd2049f">
+<div class="note" id="org3d1c5bd">
 <p>
 <b>Exercise 3.1</b>
 Find \(X\), the matrix representation of \(\mathbf{X}\) in the
@@ -1097,11 +1097,11 @@ X=\left[\begin{array}{cc}
 
 </div>
 
-<div class="note" id="org3969e39">
+<div class="note" id="orgdeb8c67">
 <p>
 <b>Exercise 3.2</b>
 Verify that \(X\) transforms the basis states consistent with Equation
-\eqref{orgb6a5ce8}.
+\eqref{org652a540}.
 </p>
 <details><summary>Show/hide solution...</summary>
 \begin{equation}
@@ -1153,7 +1153,7 @@ for the Hilbert space of \(\mathbf{M}\), we can write the trace of
 </p>
 
 \begin{equation}
-\label{org18c965c}
+\label{orgfdeb26b}
 \text{Tr}\;\left(\mathbf{M}\right)=\sum_{j}\Braket{\psi_{j}|\mathbf{M}|\psi_{j}}
 \end{equation}</li>
 <li>Interestingly, the trace is basis-independent
@@ -1165,7 +1165,7 @@ the trace of \(\mathbf{M}\) in both bases, we get the same number</li>
 </ul></li>
 </ul></li>
 </ul>
-<div class="note" id="orge74b446">
+<div class="note" id="org32debfc">
 <p>
 <b>Exercise 3.3</b>
 Find the following matrix elements of the \(\mathbf{X}\) operator..
@@ -1219,7 +1219,7 @@ Find the following matrix elements of the \(\mathbf{X}\) operator..
 
 </div>
 
-<div class="note" id="orgd0ae24a">
+<div class="note" id="org66e4918">
 <p>
 <b>Exercise 3.4</b>
 Calculate the inner products \(\vec{e}_{2}^{T}M\vec{e}_{3}\) and
@@ -1272,21 +1272,21 @@ We can see that \(\vec{e}_{2}^{T}M\vec{e}_{3}\) and \(\vec{e}_{3}^{T}M\vec{e}_{2
 <h4 id="a-basic-quantum-circuit"><span class="section-number-4">3.2.3.</span> A Basic Quantum Circuit</h4>
 <div class="outline-text-4" id="text-a-basic-quantum-circuit">
 
-<div id="orgbc83359" class="figure">
+<div id="org4bcdf0a" class="figure">
 <p><img src="img/single-qubit-timeline.png" alt="single-qubit-timeline.png" />
 </p>
 <p><span class="figure-number">Figure 1: </span>A single-Qbit timeline.</p>
 </div>
 
 
-<div id="org3402012" class="figure">
+<div id="org9de2201" class="figure">
 <p><img src="img/single-qubit-NOT.png" alt="single-qubit-NOT.png" />
 </p>
 <p><span class="figure-number">Figure 2: </span>A single Qbit timeline with a NOT operation.</p>
 </div>
 
 
-<div id="org67c47be" class="figure">
+<div id="orgce75693" class="figure">
 <p><img src="img/single-qubit-timeline-with-ops.png" alt="single-qubit-timeline-with-ops.png" />
 </p>
 <p><span class="figure-number">Figure 3: </span>A single Qbit timeline with a series of operations.</p>
@@ -1300,9 +1300,9 @@ from left to right</li>
 \(\ket{0}\)</li>
 <li>Basic single-qubit quantum circuits are shown
 <ul class="org-ul">
-<li>Figure <a href="#orgbc83359">1</a>: A straight line indicates a
+<li>Figure <a href="#org4bcdf0a">1</a>: A straight line indicates a
 single-qubit timeline without any transformations</li>
-<li>Figure <a href="#org3402012">2</a>: A single qubit transformed
+<li>Figure <a href="#org9de2201">2</a>: A single qubit transformed
 from \(\ket{0}\) to \(\ket{1}\) using a NOT operator is drawn as a
 straight line connecting to boxed \(\mathbf{X}\) (NOT gate)
 <ul class="org-ul">
@@ -1310,7 +1310,7 @@ straight line connecting to boxed \(\mathbf{X}\) (NOT gate)
 <li>The gate output is on the right (final state) and is
 \(\mathbf{X}\ket{0}=\ket{1}\)</li>
 </ul></li>
-<li>Figure <a href="#org67c47be">3</a>: two operations, \(\mathbf{A}\) and
+<li>Figure <a href="#orgce75693">3</a>: two operations, \(\mathbf{A}\) and
 \(\mathbf{B}\), transform the initial state \(\ket{0}\) in sequence
 <ul class="org-ul">
 <li>Since \(\mathbf{A}\) is on the left, it is applied first to
@@ -1339,7 +1339,7 @@ drawn in sequence from left to right</li>
 The NOT operator \(\mathbf{X}\) is equivalent to the Pauli operator,
 </p>
 \begin{equation}
-\label{org840eca6}
+\label{orge88f77e}
 \mathbf{X}=\sigma_{x}=\left[\begin{array}{cc}
 0 & 1\\
 1 & 0
@@ -1349,7 +1349,7 @@ The NOT operator \(\mathbf{X}\) is equivalent to the Pauli operator,
 In addition to \(\sigma_{x}\), there are two other Pauli operators,
 </p>
 \begin{equation}
-\label{org822bfa8}
+\label{org1dfbe8c}
 \mathbf{Y}=\sigma_{y}=\left[\begin{array}{cc}
 0 & i\\
 -i & 0
@@ -1365,7 +1365,7 @@ as
 </p>
 
 \begin{equation}
-\label{org76da1a3}
+\label{org330e43f}
 \mathbf{Y}=\sigma_{y}=\left[\begin{array}{cc}
 0 & -i\\
 i & 0
@@ -1380,11 +1380,11 @@ i & 0
 \(\mathbf{Z}\) from least to greatest going down the diagonal</li>
 <li>It is more common in quantum computing literature to use the
 definitions of Equation
-\eqref{org76da1a3}</li>
+\eqref{org330e43f}</li>
 <li>Thus, we will prefer the convention of Equation
-\eqref{org76da1a3} for
+\eqref{org330e43f} for
 quantum computing applications, and we may use the convention of
-Equation \eqref{org822bfa8} when doing quantum
+Equation \eqref{org1dfbe8c} when doing quantum
 mechanics</li>
 </ul></li>
 </ul></li>
@@ -1404,7 +1404,7 @@ combination of desirable answers</li>
 </ul></li>
 </ul></li>
 </ul>
-<div class="note" id="orgce2b754">
+<div class="note" id="org9f37c6f">
 <p>
 <b>Exercise 3.5</b>
 How does \(\mathbf{Z}\) transform the states \(\ket{0}\) and
@@ -1412,7 +1412,7 @@ How does \(\mathbf{Z}\) transform the states \(\ket{0}\) and
 </p>
 <details><summary>Show/hide solution...</summary>
 \begin{equation}
-\label{org7c9a833}
+\label{org64e3d3b}
 \mathbf{Z}\ket{0}=\left[\begin{array}{cc}
 1 & 0\\
 0 & -1
@@ -1424,7 +1424,7 @@ How does \(\mathbf{Z}\) transform the states \(\ket{0}\) and
 \end{equation}
 
 \begin{equation}
-\label{org3b1d024}
+\label{orga913bc8}
 \mathbf{Z}\ket{1}=\left[\begin{array}{cc}
 1 & 0\\
 0 & -1
@@ -1468,17 +1468,17 @@ Hadamard transformation, \(\mathbf{H}\):
 </p>
 
 \begin{equation}
-\label{orgd588740}
+\label{org76604a6}
 \mathbf{H}=\frac{1}{\sqrt{2}}\left(\mathbf{X}+\mathbf{Z}\right)
 \end{equation}</li>
 <li>The next exercise will prepare us to discover interference in quantum
 states.</li>
 </ul>
-<div class="note" id="orgbd53e21">
+<div class="note" id="orgc22bd85">
 <p>
 <b>Exercise 3.6</b>
 Consider \(\mathbf{H}\) from Equation
-\eqref{orgd588740}.
+\eqref{org76604a6}.
 </p>
 <ol class="org-ol">
 <li><p>
@@ -1491,7 +1491,7 @@ Determine how \(\mathbf{H}\) transforms the classical states
 </p>
 
 \begin{equation}
-\label{org05306df}
+\label{org0e6720b}
  \begin{aligned}
        \mathbf{H}\ket{0} & =\left(\frac{1}{\sqrt{2}}\left(\mathbf{X}+\mathbf{Z}\right)\right)\ket{0}\nonumber \\
         & =\frac{1}{\sqrt{2}}\left(\mathbf{X}\ket{0}+\mathbf{Z}\ket{0}\right)\nonumber \\
@@ -1500,13 +1500,13 @@ Determine how \(\mathbf{H}\) transforms the classical states
 \end{equation}
 <p>
 Here, we have used Equation
-\eqref{orgd588740} to expand \(\mathbf{H}\), and
+\eqref{org76604a6} to expand \(\mathbf{H}\), and
 we have used the action of \(\mathbf{H}\) on \(\ket{0}\) and
 \(\ket{1}\) from the previous exercise, see .
 </p>
 
 \begin{equation}
-\label{orgd5e7b31}
+\label{orgc6c0836}
  \begin{aligned}
        \mathbf{H}\ket{1} & =\left(\frac{1}{\sqrt{2}}\left(\mathbf{X}+\mathbf{Z}\right)\right)\ket{1}\nonumber \\
         & =\frac{1}{\sqrt{2}}\left(\mathbf{X}\ket{1}+\mathbf{Z}\ket{1}\right)\nonumber \\
@@ -1544,8 +1544,8 @@ column-wise manner:
 \end{equation}
 <p>
 Alternately, we could use Equations
-\eqref{org840eca6} and
-\eqref{org76da1a3}.<br />
+\eqref{orge88f77e} and
+\eqref{org330e43f}.<br />
 </p>
 </details></li>
 <li><p>
@@ -1555,7 +1555,7 @@ Hadamard operation. Calculate the probabilities of measuring
 </p>
 <details><summary>Show/hide solution...</summary>The circuit
 <p>
-is shown in Figure <a href="#orgca20f61">4</a>. For the initial
+is shown in Figure <a href="#orgc64950f">4</a>. For the initial
 state, we have a 100% probability for measuring "0" and a 0%
 probability of measuring state "1":
 </p>
@@ -1577,7 +1577,7 @@ so we can calculate an equal probability for measuring "0" or "1":
 \end{equation}
 
 
-<div id="orgca20f61" class="figure">
+<div id="orgc64950f" class="figure">
 <p><img src="img/single-qubit-H-ket0.png" alt="single-qubit-H-ket0.png" />
 </p>
 <p><span class="figure-number">Figure 4: </span>A single qubit timeline with a \(\mathbf{H}\) operation on \(\ket{0}\).</p>
@@ -1593,7 +1593,7 @@ Hadamard operation. Calculate the probabilities of measuring
 \(\ket{1}\), we must first transform the conventional inital
 \(\ket{0}\) using the \(\mathbf{X}\) operator. Then, we can apply a
 \(\mathbf{H}\) operation. The circuit is shown in Figure
-<a href="#org6a6eed8">5</a>. For the initial state, we have a
+<a href="#org95d752e">5</a>. For the initial state, we have a
 100% probability for measuring "1" and a 0% probability of measuring
 state "0":
 </p>
@@ -1619,7 +1619,7 @@ difference between the kets \(\ket{\pm}\).
 </p>
 
 
-<div id="org6a6eed8" class="figure">
+<div id="org95d752e" class="figure">
 <p><img src="img/single-qubit-H-ket1.png" alt="single-qubit-H-ket1.png" />
 </p>
 <p><span class="figure-number">Figure 5: </span>A single qubit timeline with a \(\mathbf{H}\) operation on \(\ket{0}\).</p>
@@ -1629,14 +1629,14 @@ difference between the kets \(\ket{\pm}\).
 
 </div>
 
-<div class="note" id="org8b4ffc7">
+<div class="note" id="orgf8049e8">
 <p>
 <b>Exercise 3.7</b>
-Consider the circuit of Figure <a href="#orgb06d603">6</a>.
+Consider the circuit of Figure <a href="#org5af34c1">6</a>.
 </p>
 
 
-<div id="orgb06d603" class="figure">
+<div id="org5af34c1" class="figure">
 <p><img src="img/single-qubit-Hsq.png" alt="single-qubit-Hsq.png" />
 </p>
 <p><span class="figure-number">Figure 6: </span>A single Qbit timeline with an \(\mathbf{H}^{2}\) operation on \(\ket{0}\).</p>
@@ -1647,7 +1647,7 @@ Find the final state \(\ket{\psi_{0}}\).<br />
 </p>
 <details><summary>Show/hide solution...</summary>
 \begin{equation}
-\label{org7a1be1e}
+\label{org5d3bfbd}
    \begin{aligned}
          \ket{\psi_{0}} & =\mathbf{H}\ket{+}=\frac{1}{\sqrt{2}}\mathbf{H}\left(\ket{0}+\ket{1}\right)\nonumber \\
           & =\frac{1}{\sqrt{2}}\left(\mathbf{H}\ket{0}+\mathbf{H}\ket{1}\right)\nonumber \\
@@ -1674,14 +1674,14 @@ of measuring "1":
 
 </div>
 
-<div class="note" id="orgb9075c8">
+<div class="note" id="org9adfa1b">
 <p>
 <b>Exercise 3.8</b>
-Consider the circuit of Figure <a href="#orgb62060a">7</a>.
+Consider the circuit of Figure <a href="#org5dfeccd">7</a>.
 </p>
 
 
-<div id="orgb62060a" class="figure">
+<div id="org5dfeccd" class="figure">
 <p><img src="img/single-qubit-Hsq-ket1.png" alt="single-qubit-Hsq-ket1.png" />
 </p>
 <p><span class="figure-number">Figure 7: </span>A single Qbit timeline with an \(\mathbf{H}^{2}\) operation on \(\ket{1}\).</p>
@@ -1692,7 +1692,7 @@ Find the final state \(\ket{\psi_{1}}\).<br />
 </p>
 <details><summary>Show/hide solution...</summary>
 \begin{equation}
-\label{org6fc5c8d}
+\label{org948770e}
    \begin{aligned}
          \ket{\psi_{1}} & =\mathbf{H}\ket{-}=\frac{1}{\sqrt{2}}\mathbf{H}\left(\ket{0}-\ket{1}\right)\nonumber \\
           & =\frac{1}{\sqrt{2}}\left(\mathbf{H}\ket{0}-\mathbf{H}\ket{1}\right)\nonumber \\
@@ -1721,7 +1721,7 @@ of measuring "0":
 <ul class="org-ul">
 <li>In the previous two exercises, we have probability amplitudes
 \(c_{k}\) canceling in the lines prior to Equations
-\eqref{org7a1be1e} and \eqref{org6fc5c8d}
+\eqref{org5d3bfbd} and \eqref{org948770e}
 <ul class="org-ul">
 <li>This is a destructive interference, which leads to zero probability
 \(c_{k}^{\ast}c_{k}=\left|c_{k}\right|^{2}\) of measuring certain
@@ -1827,7 +1827,7 @@ qc.draw(<span style="color: #CC9393;">"mpl"</span>, filename=figname)
 </div>
 
 
-<div id="orge452976" class="figure">
+<div id="orgca1d06b" class="figure">
 <p><img src="img/simple-circuit-I-qiskit.png" alt="simple-circuit-I-qiskit.png" />
 </p>
 <p><span class="figure-number">Figure 8: </span>A single-Qbit timeline.</p>
@@ -1877,7 +1877,7 @@ qc.draw(<span style="color: #CC9393;">"mpl"</span>, filename=figname)
 </div>
 
 
-<div id="orgce42a2c" class="figure">
+<div id="org172ff86" class="figure">
 <p><img src="img/simple-circuit-I-qiskit-meas.png" alt="simple-circuit-I-qiskit-meas.png" />
 </p>
 <p><span class="figure-number">Figure 9: </span>A single-qubit timeline with a measurement gate.</p>
@@ -1947,13 +1947,13 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </pre>
 
 
-<div id="org704a828" class="figure">
+<div id="orga36e9f9" class="figure">
 <p><img src="img/simple-circuit-histogram.png" alt="simple-circuit-histogram.png" />
 </p>
 <p><span class="figure-number">Figure 10: </span>Results of a single-qubit circuit and measurement.</p>
 </div>
 <ul class="org-ul">
-<li>The results shown in Figure <a href="#org704a828">10</a>
+<li>The results shown in Figure <a href="#orga36e9f9">10</a>
 show that we measured "0" for all 1024 shots, and there were no "1"
 measurements. Does this make sense? Let's step through the circuit
 <ul class="org-ul">
@@ -2008,7 +2008,7 @@ qc.draw(<span style="color: #CC9393;">"mpl"</span>, filename=figname)
 </div>
 
 
-<div id="orgc472c1d" class="figure">
+<div id="org7b6a3cb" class="figure">
 <p><img src="img/simple-circuit-X-qiskit-meas.png" alt="simple-circuit-X-qiskit-meas.png" />
 </p>
 <p><span class="figure-number">Figure 11: </span>A single-qubit is transformed from \(\ket{0}\) to \(\ket{1}\) and measured.</p>
@@ -2043,7 +2043,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </pre>
 
 
-<div id="org2adfcdb" class="figure">
+<div id="orge9704de" class="figure">
 <p><img src="img/simple-circuit-X-histogram.png" alt="simple-circuit-X-histogram.png" />
 </p>
 <p><span class="figure-number">Figure 12: </span>Results of a single-qubit circuit and measurement after transforming the prepared state \(\ket{0}\) to \(\ket{1}\).</p>
@@ -2086,7 +2086,7 @@ qc.draw(<span style="color: #CC9393;">"mpl"</span>, filename=figname)
 </div>
 
 
-<div id="org6ea0c2a" class="figure">
+<div id="org45cbee7" class="figure">
 <p><img src="img/simple-circuit-H-qiskit-meas.png" alt="simple-circuit-H-qiskit-meas.png" />
 </p>
 <p><span class="figure-number">Figure 13: </span>A single-qubit is transformed from \(\ket{0}\) to \(\ket{+}\) and measured.</p>
@@ -2117,11 +2117,11 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </div>
 
 <pre class="example">
-{'1': 487, '0': 537}
+{'0': 502, '1': 522}
 </pre>
 
 
-<div id="orga38e269" class="figure">
+<div id="org130b6e2" class="figure">
 <p><img src="img/simple-circuit-H-histogram.png" alt="simple-circuit-H-histogram.png" />
 </p>
 <p><span class="figure-number">Figure 14: </span>Results of a single-qubit circuit and measurement after transforming the prepared state \(\ket{0}\) to \(\ket{+}\).</p>
@@ -2162,7 +2162,7 @@ qc.draw(<span style="color: #CC9393;">"mpl"</span>, filename=figname)
 </div>
 
 
-<div id="org8007ef5" class="figure">
+<div id="orgb1d88cf" class="figure">
 <p><img src="img/simple-circuit-XH-qiskit-meas.png" alt="simple-circuit-XH-qiskit-meas.png" />
 </p>
 <p><span class="figure-number">Figure 15: </span>A single-qubit is transformed from \(\ket{0}\) to \(\ket{1}\), and then finally to \(\ket{-}\) before measurement.</p>
@@ -2193,11 +2193,11 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </div>
 
 <pre class="example">
-{'0': 519, '1': 505}
+{'0': 489, '1': 535}
 </pre>
 
 
-<div id="org0535885" class="figure">
+<div id="orga4ba7ef" class="figure">
 <p><img src="img/simple-circuit-XH-histogram.png" alt="simple-circuit-XH-histogram.png" />
 </p>
 <p><span class="figure-number">Figure 16: </span>Results of a single-qubit circuit and measurement after transforming the prepared state \(\ket{0}\) to \(\ket{-}\).</p>
@@ -2223,7 +2223,7 @@ appears in two essentially important equations from quantum mechanics:
 The <b>time-dependent Schrödinger equation</b> (TDSE),
 </p>
 \begin{equation}
-\label{org35d5054}
+\label{org17a79bd}
 \frac{d}{dt}\ket{\psi}=-\frac{i}{\hbar}\hat{H}\ket{\psi}
 \end{equation}
 <ul class="org-ul">
@@ -2236,7 +2236,7 @@ shown that the state at some later time \(t\) is
 </p>
 
 \begin{equation}
-\label{org83b3ae5}
+\label{org4c0d7a8}
 \ket{\psi\left(t\right)}=\exp\left(-\frac{i}{\hbar}\hat{H}t\right)\ket{\psi\left(0\right)}.
 \end{equation}
 <ul class="org-ul">
@@ -2244,7 +2244,7 @@ shown that the state at some later time \(t\) is
 This may often be written as
 </p>
 \begin{equation}
-\label{org0816d34}
+\label{org211f2eb}
 \ket{\psi\left(t\right)}=\hat{U}\left(t\right)\ket{\psi\left(0\right)},
 \end{equation}
 <p>
@@ -2252,7 +2252,7 @@ where
 </p>
 
 \begin{equation}
-\label{orge29a997}
+\label{orgb9f0ca1}
 \hat{U}\left(t\right)=\exp\left(-\frac{i}{\hbar}\hat{H}t\right)
 \end{equation}</li>
 </ul></li>
@@ -2263,7 +2263,7 @@ where
 The <b>time-independent Schrödinger equation</b>,
 </p>
 \begin{equation}
-\label{org256ab39}
+\label{orgc593083}
 \hat{H}\ket{\psi_{n}}=E_{n}\ket{\psi_{n}}
 \end{equation}
 <p>
@@ -2314,9 +2314,9 @@ Hadamard operation and the Hamiltonian</li>
 </ul></li>
 <li>We will focus on the simpler of the two equations, the
 time-independent Schrödinger equation of Equation
-\eqref{org256ab39}
+\eqref{orgc593083}
 <ul class="org-ul">
-<li>Notice that Equation \eqref{org256ab39} is nothing more than
+<li>Notice that Equation \eqref{orgc593083} is nothing more than
 an eigenvalue problem, with eigenvalues \(\left\{ E_{n}\right\}\)
 and eigenstates \(\left\{ \ket{\psi_{n}}\right\}\)</li>
 <li>In the context of quantum mechanics, the eigenvalues
@@ -2349,7 +2349,7 @@ energies"</li>
 Recall the Volt is an energy per unit charge:
 </p>
 \begin{equation}
-\label{orgf836114}
+\label{orgef62ae4}
 1\;\text{V}=\frac{1\;\text{J}}{1\;\text{C}}
 \end{equation}
 <ul class="org-ul">
@@ -2366,7 +2366,7 @@ where
 </p>
 
 \begin{equation}
-\label{org3b774a3}
+\label{org48c38a2}
 q_{e}=1.602\times10^{-19}\;\text{C}
 \end{equation}
 <ul class="org-ul">
@@ -2374,7 +2374,7 @@ q_{e}=1.602\times10^{-19}\;\text{C}
 Thus, we can covert eV to J:
 </p>
 \begin{equation}
-\label{org1eba9ab}
+\label{org9559865}
 1\;\text{eV}=\frac{1\;\text{J}}{1\;\text{C}}\left(1.602\times10^{-19}\;\text{C}\right)=1.602\times10^{-19}\;\text{J}
 \end{equation}</li>
 </ul></li>
@@ -2402,10 +2402,10 @@ eneriges for a transition of the system from state \(\ket{m}\) to
 state \(\ket{n}\)</li>
 </ul></li>
 </ul>
-<div class="note" id="orgbd4440e">
+<div class="note" id="org50c1f3d">
 <p>
 <b>Exercise 3.9</b>
-Consider the computational molecule of Figure <a href="#org9488e30">17</a>.
+Consider the computational molecule of Figure <a href="#orgdeeb857">17</a>.
 Write the Hamiltonian for this two-state molecule given that state
 \(\ket{1}\) is an energy \(\Delta\) higher than state \(\ket{0}\), and
 the transition energy for \(\ket{0}\rightarrow\ket{1}\) or
@@ -2434,7 +2434,7 @@ relationships:
 </p>
 
 \begin{equation}
-\label{orgeb9f01d}
+\label{orgabf4e94}
 \braket{1|\hat{H}|1}-\braket{0|\hat{H}|0}=\Delta,
 \end{equation}
 <p>
@@ -2453,31 +2453,31 @@ between \(\braket{1|\hat{H}|1}\) and \(\braket{0|\hat{H}|0}\):
 </p>
 
 \begin{equation}
-\label{org5ab1db4}
+\label{org8e0ef60}
 0\equiv\frac{1}{2}\left(\braket{1|\hat{H}|1}+\braket{0|\hat{H}|0}\right)
 \end{equation}
 <p>
 We can eliminate \(\braket{0|\hat{H}|0}\) using Equation
-\eqref{orgeb9f01d} to obtain
+\eqref{orgabf4e94} to obtain
 \(\braket{1|\hat{H}|1}-\Delta=\braket{0|\hat{H}|0}\) so that Equation
-\eqref{org5ab1db4} becomes
+\eqref{org8e0ef60} becomes
 </p>
 \begin{equation}
 0\equiv\frac{1}{2}\left(\braket{1|\hat{H}|1}+\braket{1|\hat{H}|1}-\Delta\right)\quad\rightarrow\quad\braket{1|\hat{H}|1}=\frac{\Delta}{2}.
 \end{equation}
 <p>
-Similarly, we can use Equation \eqref{orgeb9f01d} to obtain
+Similarly, we can use Equation \eqref{orgabf4e94} to obtain
 \(\braket{1|\hat{H}|1}=\braket{0|\hat{H}|0}+\Delta\), which gives us
 </p>
 \begin{equation}
 0\equiv\frac{1}{2}\left(\braket{0|\hat{H}|0}+\Delta+\braket{0|\hat{H}|0}\right)\quad\rightarrow\quad\braket{0|\hat{H}|0}=-\frac{\Delta}{2}
 \end{equation}
 <p>
-Thus, we can use Equations \eqref{org840eca6} and
-\eqref{org822bfa8} to write the Hamiltonian as
+Thus, we can use Equations \eqref{orge88f77e} and
+\eqref{org1dfbe8c} to write the Hamiltonian as
 </p>
 \begin{equation}
-\label{orge579e31}
+\label{org1f73463}
 \hat{H}=\left[\begin{array}{cc}
 -\frac{\Delta}{2} & -\gamma\\
 -\gamma & \frac{\Delta}{2}
@@ -2487,7 +2487,7 @@ Thus, we can use Equations \eqref{org840eca6} and
 Here,
 we have used \(\sigma_{x}\) and \(\sigma_{z}\) to write the Hamiltonian
 in a nicer form. Notice that we are using the quantum mechanics
-convention of Equation \eqref{org822bfa8}.
+convention of Equation \eqref{org1dfbe8c}.
 </p>
 </details>
 
@@ -2513,11 +2513,11 @@ oscillator), we usually label the ground state energy \(E_{0}\)</li>
 state energy \(E_{0}\) or \(E_{1}\) is called the <b>ground state</b>.</li>
 </ul></li>
 </ul>
-<div class="note" id="org9c52d9f">
+<div class="note" id="org26d27ba">
 <p>
 <b>Exercise 3.10</b>
 Calculate the ground state of the molecule from Figure
-<a href="#org9488e30">17</a> by hand.
+<a href="#orgdeeb857">17</a> by hand.
 </p>
 <details><summary>Show/hide solution...</summary>
 <p>
@@ -2565,13 +2565,13 @@ E_{2} & =\frac{1}{2}\sqrt{\Delta^{2}+4\gamma^{2}}
 \end{equation}
 <p>
 Now that we have \(E_{1}\), we can use it in Equation
-\eqref{org256ab39} along with \(\hat{H}\) to find
+\eqref{orgc593083} along with \(\hat{H}\) to find
 \(\ket{\psi_{1}}\). Write the time-independent Schrödinger equation for
 \(E_{1}\) and \(\ket{\psi_{1}}\):
 </p>
 
 \begin{equation}
-\label{orga3082e5}
+\label{org1cfe940}
 \begin{aligned}
 \hat{H}\ket{\psi_{1}} & =E_{1}\ket{\psi_{1}}\nonumber \\
 & \downarrow\nonumber \\
@@ -2595,7 +2595,7 @@ If we take \(b=1\), then
 </p>
 
 \begin{equation}
-\label{orgdbf12fc}
+\label{orga403f05}
 a=\frac{\Delta+\sqrt{\Delta^{2}+4\gamma^{2}}}{2\gamma}
 \end{equation}
 <p>
@@ -2615,7 +2615,7 @@ We need to normalize this:
 </p>
 
 \begin{equation}
-\label{org91d3063}
+\label{org01f1ccd}
 \ket{\psi_{0}^{\prime}}=\frac{\ket{\psi_{0}}}{\sqrt{\braket{\psi_{0}|\psi_{0}}}}=\frac{1}{\sqrt{a^{2}+1}}\left[\begin{array}{c}
 a\\
 1
@@ -2624,8 +2624,8 @@ a\\
 <p>
 We could write the normalized ground state out in
 greater detail by substituting
-\eqref{orgdbf12fc} into Equation
-\eqref{org91d3063}, but things
+\eqref{orga403f05} into Equation
+\eqref{org01f1ccd}, but things
 would just get messier, so let's not. It can be shown that the
 probability of measuring 0 and 1 are as follows:
 </p>
@@ -2637,7 +2637,7 @@ p\left(1\right) & =\frac{1}{a^{2}+1}=\frac{1}{2}\left(1-\frac{\Delta}{\sqrt{4\ga
 \end{equation}
 <p>
 Recall that we are using the quantum mechanics
-convention of Equation \eqref{org822bfa8} for \(\mathbf{Z}\).
+convention of Equation \eqref{org1dfbe8c} for \(\mathbf{Z}\).
 </p>
 </details>
 
@@ -2655,7 +2655,7 @@ let \(\mathbf{Q}\) have eigenvalues \(q\) with associated eigenstates
 </p>
 
 \begin{equation}
-\label{orgdb7f50d}
+\label{org9561c5b}
 \mathbf{Q}\ket{q}=q\ket{q}
 \end{equation}</li>
 <li>The eigenvalues \(\left\{ q\right\}\) are the only possible results of
@@ -2673,7 +2673,7 @@ system:
 </p>
 
 \begin{equation}
-\label{orgbc7a375}
+\label{org706e6a2}
 \braket{q|q^{\prime}}=\delta_{q,q^{\prime}}=\begin{cases}
 1, & q=q^{\prime}\\
 0, & q\neq q^{\prime}
@@ -2685,7 +2685,7 @@ An arbitrary state \(\ket{\psi}\) may be expanded over the eigenbasis
 </p>
 
 \begin{equation}
-\label{org8f7eed4}
+\label{orged533e2}
 \ket{\psi}=\sum_{q}c_{q}\ket{q},
 \end{equation}
 <p>
@@ -2694,7 +2694,7 @@ are amplitudes, and the probability for measuring \(q\) is given by
 </p>
 
 \begin{equation}
-\label{orgc7451b8}
+\label{org88f5ece}
 p\left(q\right)=\left|c_{q}\right|^{2}=c_{q}^{\ast}c_{q}
 \end{equation}
 <ul class="org-ul">
@@ -2712,7 +2712,7 @@ is defined as
 </p>
 
 \begin{equation}
-\label{org41a5515}
+\label{org665639d}
 \braket{\mathbf{Q}}=\braket{\psi|\mathbf{Q}|\psi}
 \end{equation}
 <ul class="org-ul">
@@ -2730,9 +2730,9 @@ Expand this using Equation
 \end{equation}
 <ul class="org-ul">
 <li>Here, we used
-\eqref{orgdb7f50d},
-\eqref{orgbc7a375},
-and \eqref{orgc7451b8}</li>
+\eqref{org9561c5b},
+\eqref{org706e6a2},
+and \eqref{org88f5ece}</li>
 </ul></li>
 </ul></li>
 <li>The astute reader will understand what is happening here:
@@ -2752,7 +2752,7 @@ simply the expectation value of \(\mathbf{Q}\)</li>
 </ul></li>
 </ul></li>
 </ul>
-<div class="note" id="orge96ff07">
+<div class="note" id="orgd104ab0">
 <p>
 <b>Exercise 3.11</b>
 Calculate \(\braket{\mathbf{Z}}\) for the following wave functions:
@@ -2861,19 +2861,19 @@ Thus: \[\begin{aligned}
 
 </div>
 
-<div class="note" id="orgc24537a">
+<div class="note" id="org389edd2">
 <p>
 <b>Exercise 3.12</b>
 Calculate the (normalized) ground state, \(\ket{\psi_{0}^{\prime}}\) of
-the molecule from Figure <a href="#org9488e30">17</a> using Python. Let
+the molecule from Figure <a href="#orgdeeb857">17</a> using Python. Let
 \(\gamma=0.05\;\text{eV}\), and choose different values of \(\Delta\)
 over the domain \(-0.5\;\text{eV}<\Delta<0.5\;\text{eV}\). For each
 value of \(\Delta,\) plot the polarization,
 \(P=\braket{\psi_{0}^{\prime}|\sigma_{z}|\psi_{0}^{\prime}}\). See
 Equations
-\eqref{orge579e31},
-\eqref{orgdbf12fc}, and
-\eqref{org91d3063}.
+\eqref{org1f73463},
+\eqref{orga403f05}, and
+\eqref{org01f1ccd}.
 </p>
 <details><summary>Show/hide solution...</summary>
 <p>
@@ -2886,7 +2886,7 @@ The Python code used to produce this figure is shown below. We can
 observe that whenever \(\Delta>0\), the QCA cell favors state "0"; but,
 when \(\Delta<1\), the QCA cell favors state "1". This makes sense
 because \(\Delta\) is the energy difference between states 1 and 0 for
-the cell (see Equation \eqref{orgeb9f01d}. The cell
+the cell (see Equation \eqref{orgabf4e94}. The cell
 prefers the lower-energy configuration.
 </p>
 <div class="org-src-container">
@@ -3160,7 +3160,7 @@ system relaxes to the ground state</li>
 <li>Rather, we will focus on calculating the ground state of a device or a
 circuit</li>
 </ul>
-<div class="note" id="orgb0f6fd1">
+<div class="note" id="org0862e95">
 <p>
 <b>Exercise 3.13</b>
 Repeat Exercise 3.12, but this time, perform the calculation using
@@ -3178,7 +3178,7 @@ basics of quantum mechanics and quantum information processing.
 
 </div>
 
-<div class="note" id="org40fb12a">
+<div class="note" id="org33178e5">
 <p>
 <b>Exercise 3.14</b>
 In Exercise 3.12, calculated the ground state of an isolated QCA cell,
@@ -3234,7 +3234,7 @@ Recall that the potential energy between two charges \(q_{1}\) and
 </p>
 
 \begin{equation}
-\label{org86a6f17}
+\label{orgbd3c6f3}
 U=q_{2}\mathbf{E}_{1}\left(\mathbf{r}_{2}\right)=\frac{q_{1}q_{2}}{4\pi\varepsilon_{0}\left|\mathbf{r}_{2}-\mathbf{r}_{1}\right|},
 \end{equation}
 <p>
@@ -3307,7 +3307,7 @@ on dot zero:
 </p>
 
 \begin{equation}
-\label{org6192b84}
+\label{orge35837f}
 U_{1,\text{fnc}}=U_{0,\text{fnc}}.
 \end{equation}
 <p>
@@ -3323,7 +3323,7 @@ Thus, if we want to calculate \(\Delta,\)we have
 </p>
 
 \begin{equation}
-\label{orge39a545}
+\label{org2c37862}
 \begin{aligned}
 \Delta & =\braket{1|\hat{H}|1}-\braket{0|\hat{H}|0}=\cancel{U_{1,\text{fnc}}}+U_{1,\text{mc}}-\cancel{U_{0,\text{fnc}}}-U_{0,\text{mc}}\nonumber \\
  & \stackrel{\left(\ref{eq:DQD_FNC_potential}\right)}{=}U_{1,\text{mc}}-U_{0,\text{mc}}\nonumber \\
@@ -3339,7 +3339,7 @@ where
 </p>
 
 \begin{equation}
-\label{org7291a93}
+\label{org27f9a6e}
 \kappa=-\left(\frac{1}{\sqrt{2}}-1\right)\frac{q_{e}^{2}}{4\pi\varepsilon_{0}a}=\left(1-\frac{1}{\sqrt{2}}\right)\frac{q_{e}^{2}}{4\pi\varepsilon_{0}a}.
 \end{equation}
 <p>
@@ -3351,7 +3351,7 @@ geometric and physical constants:
 </p>
 
 \begin{equation}
-\label{orgbb870dc}
+\label{org4571e90}
 \Delta\left(P_{\text{drv}}\right)=\left(1-\frac{1}{\sqrt{2}}\right)\frac{q_{e}^{2}}{4\pi\varepsilon_{0}a}P_{\text{drv}}.
 \end{equation}
 <div class="org-src-container">
@@ -3412,7 +3412,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 
 <p>
 The result of this code is shown in Figure
-<a href="#org665305c">21</a>.
+<a href="#org2dbfdc2">21</a>.
 </p>
 <p>
 <a href="img/cell-cell-response-annotated_py">img/cell-cell-response-annotated_py</a>
@@ -3421,7 +3421,7 @@ The result of this code is shown in Figure
 
 </div>
 
-<div class="note" id="org6aa3516">
+<div class="note" id="orgd76010e">
 <p>
 This demo shows how a double-dot QCA cell responds to a neighboring
 driver cell. Drag the slider to set the driver polarization
@@ -3553,7 +3553,7 @@ draw();
 
 </div>
 
-<div class="note" id="org7b9d197">
+<div class="note" id="orgabd0526">
 <p>
 <b>Exercise 3.15</b>
 Determine the cost of a bit flip, given a fully-polarized driver.
@@ -3561,7 +3561,7 @@ Determine the cost of a bit flip, given a fully-polarized driver.
 <details><summary>Show/hide solution...</summary>
 <p>
 Suppose that \(P_{\text{drv}}=1\). Then, Equation
-\eqref{orgbb870dc} gives us
+\eqref{org4571e90} gives us
 </p>
 \begin{equation}
 \Delta\left(1\right)=\left(1-\frac{1}{\sqrt{2}}\right)\frac{q_{e}^{2}}{4\pi\varepsilon_{0}a}\left(1\right).
@@ -3577,7 +3577,7 @@ mean? Recall that \(\Delta\) is the potential energy by which
 must be added to the system to force the target cell to take state
 \(\ket{1}\).<br />
 On the other hand, if \(P_{\text{drv}}=-1\), Equation
-\eqref{orgbb870dc} gives us
+\eqref{org4571e90} gives us
 </p>
 \begin{equation}
 \Delta\left(-1\right)=-\left(1-\frac{1}{\sqrt{2}}\right)\frac{q_{e}^{2}}{4\pi\varepsilon_{0}a}.
@@ -3593,7 +3593,7 @@ and we call it the kink energy,
 </p>
 
 \begin{equation}
-\label{org214a261}
+\label{org0c451fd}
 E_{k}=\left(1-\frac{1}{\sqrt{2}}\right)\frac{q_{e}^{2}}{4\pi\varepsilon_{0}a}.
 \end{equation}
 <p>
@@ -3643,7 +3643,7 @@ we can form the operator
 </p>
 
 \begin{equation}
-\label{org4000731}
+\label{orgd31031f}
 \hat{\rho}=\ket{\psi}\bra{\psi}=\begin{bmatrix}c_{0}\\
 c_{1}
 \end{bmatrix}\left[\begin{array}{cc}
@@ -3662,13 +3662,13 @@ For an operator \(\mathbf{O}\), the expectation value
 </p>
 
 \begin{equation}
-\label{org64732d1}
+\label{org7a05b60}
 \Braket{\mathbf{O}}=\text{Tr}\;\left(\mathbf{O}\hat{\rho}\right)=\text{Tr}\;\left(\hat{\rho}\mathbf{O}\right)=\sum_{j}\Braket{j|\mathbf{O}\hat{\rho}|j}=\sum_{j}\Braket{j|\hat{\rho}\mathbf{O}|j}
 \end{equation}
 <ul class="org-ul">
 <li>This expression is completely equivalent to the expectation value
 of Equation
-\eqref{org41a5515}</li>
+\eqref{org665639d}</li>
 <li><p>
 A property that sometimes comes in useful for the trace is that we
 can cyclically permute the operators in a trace and still get the
@@ -3676,7 +3676,7 @@ same value:
 </p>
 
 \begin{equation}
-\label{orgcf69841}
+\label{org4b52414}
 \text{Tr}\;\left(\mathbf{A}\mathbf{B}\mathbf{C}\right)=\text{Tr}\;\left(\mathbf{C}\mathbf{A}\mathbf{B}\right)=\text{Tr}\;\left(\mathbf{B}\mathbf{C}\mathbf{A}\right)
 \end{equation}
 <ul class="org-ul">
@@ -3685,18 +3685,18 @@ from one end of the product to the other</li>
 </ul></li>
 <li><p>
 For a product of two operators, Equation
-\eqref{orgcf69841}
+\eqref{org4b52414}
 reduces to
 </p>
 
 \begin{equation}
-\label{orgdffd58c}
+\label{org030bbed}
 \text{Tr}\;\left(\mathbf{A}\mathbf{B}\right)=\text{Tr}\;\left(\mathbf{B}\mathbf{A}\right)
 \end{equation}</li>
 </ul></li>
 </ul></li>
 </ul>
-<div class="note" id="orgd7a6488">
+<div class="note" id="orgf300a52">
 <p>
 <b>Exercise 3.17</b>
 Write a Python function that converts a ket to a density operator.
@@ -3789,7 +3789,7 @@ We can expand any single-qubit density operator over the matrices
 </p>
 
 \begin{equation}
-\label{org25d4220}
+\label{org212e877}
 \hat{\rho}=\frac{1}{2}\left(a_{0}\mathbf{1}+a_{x}\hat{\sigma}_{x}+a_{y}\hat{\sigma}_{y}+a_{z}\hat{\sigma}_{z}\right)
 \end{equation}
 <p>
@@ -3800,7 +3800,7 @@ with real coefficients \(\{a_{0},a_{1},a_{2},a_{3}\}\)
 For a simpler notation, we will define
 </p>
 \begin{equation}
-\label{org1d459b5}
+\label{org28ba214}
 \hat{\sigma}_{0}=\mathbf{1},\quad\hat{\sigma}_{1}=\hat{\sigma}_{x},\quad\hat{\sigma}_{2}=\hat{\sigma}_{y},\quad\mbox{and}\quad\hat{\sigma}_{3}=\hat{\sigma}_{z},
 \end{equation}
 <p>
@@ -3808,7 +3808,7 @@ and we rewrite our expansion as
 </p>
 
 \begin{equation}
-\label{org9644875}
+\label{orgb0e899b}
 \hat{\rho}=\sum_{k=0}^{3}\frac{1}{2}a_{k}\hat{\sigma}_{k}
 \end{equation}</li>
 <li><p>
@@ -3817,7 +3817,7 @@ follows:
 </p>
 
 \begin{equation}
-\label{org4e1f5e4}
+\label{orgd61a6cc}
 a_{k}=\mbox{Tr}\;\left(\hat{\rho}\hat{\sigma}_{k}\right)\stackrel{\left(\ref{eq:ExpectationValueDensityMatrix}\right)}{=}\Braket{\hat{\sigma}_{k}}
 \end{equation}</li>
 <li>For any normalized \(\ket{\psi}\), \(a_{0}=1\), so this doesn't tell
@@ -3835,7 +3835,7 @@ using \(a_{1}\), \(a_{2}\), and \(a_{3}\)</li>
 Thus, in this example, our Bloch vector is
 </p>
 \begin{equation}
-\label{org632e8ce}
+\label{orgffb7d12}
 \vec{\lambda}\equiv\begin{bmatrix}a_{1}\\
 a_{2}\\
 a_{3}
@@ -3848,11 +3848,11 @@ formalism as
 </p>
 
 \begin{equation}
-\label{org14d2596}
+\label{orgf6fd3e7}
 a_{k}=\braket{\hat{\sigma}_{k}}=\braket{\psi|\hat{\sigma}_{k}|\psi}
 \end{equation}</li>
 </ul>
-<div class="note" id="org0734343">
+<div class="note" id="org6c92145">
 <p>
 <b>Exercise 3.18</b>
 Write a Python functions to do the following:
@@ -3861,7 +3861,7 @@ Write a Python functions to do the following:
 <li>Convert a ket to a density operator</li>
 <li>Convert a ket to a Bloch vector
 See Equation
-\eqref{org4000731}. Do
+\eqref{orgd31031f}. Do
 your work in Python.</li>
 </ol>
 <details><summary>Show/hide solution...</summary>
@@ -3936,14 +3936,14 @@ The solution code is given below:
 
 </div>
 
-<div class="note" id="orgcd8e846">
+<div class="note" id="org1c33f6f">
 <p>
 <b>Exercise 3.19</b>
 Visualize the Bloch vector for the following states: \(\ket{0}\),
 \(\ket{1}\), \(\ket{+}\), and \(\ket{-}\).
 See Equation
-\eqref{org4000731} and
-\eqref{org4e1f5e4}.
+\eqref{orgd31031f} and
+\eqref{orgd61a6cc}.
 </p>
 <details><summary>Show/hide solution...</summary>
 <p>
@@ -4065,7 +4065,7 @@ sys.path.append(pydir)
 </div>
 <div class="org-center">
 
-<div id="org83dfb76" class="figure">
+<div id="orgffd4258" class="figure">
 <p><img src="img/BV0.png" alt="BV0.png" />
 </p>
 <p><span class="figure-number">Figure 17: </span>The Bloch vector for \(\ket{0}\).</p>
@@ -4073,7 +4073,7 @@ sys.path.append(pydir)
 </div>
 <div class="org-center">
 
-<div id="orgbac8765" class="figure">
+<div id="orgfb04a08" class="figure">
 <p><img src="../../../../Research/QuantComp/QMechQInfo/lyx/img/BV1.png" alt="BV1.png" />
 </p>
 <p><span class="figure-number">Figure 18: </span>The Bloch vector for \(\ket{1}\).</p>
@@ -4081,7 +4081,7 @@ sys.path.append(pydir)
 </div>
 <div class="org-center">
 
-<div id="org2670477" class="figure">
+<div id="orga4af8e0" class="figure">
 <p><img src="../../../../Research/QuantComp/QMechQInfo/lyx/img/BVplus.png" alt="BVplus.png" />
 </p>
 <p><span class="figure-number">Figure 19: </span>The Bloch vector for \(\ket{+}\).</p>
@@ -4089,7 +4089,7 @@ sys.path.append(pydir)
 </div>
 <div class="org-center">
 
-<div id="org97b1316" class="figure">
+<div id="org5e5e00d" class="figure">
 <p><img src="../../../../Research/QuantComp/QMechQInfo/lyx/img/BVminus.png" alt="BVminus.png" />
 </p>
 <p><span class="figure-number">Figure 20: </span>The Bloch vector for \(\ket{-}\).</p>
@@ -4110,7 +4110,7 @@ exponential of \(\mathbf{X}\):
 </p>
 
 \begin{equation}
-\label{orgc0bc035}
+\label{org6ae2364}
 \mathbf{R}_{x}\left(\theta_{x}\right)=\exp\left(-i\frac{\theta_{x}}{2}\mathbf{X}\right)=\begin{bmatrix}\cos\left(\theta_{x}/2\right) & -i\sin\left(\theta_{x}/2\right)\\
 -i\sin\left(\theta_{x}/2\right) & \cos\left(\theta_{x}/2\right)
 \end{bmatrix}.
@@ -4125,16 +4125,16 @@ about the \(\hat{z}\) axis in the Bloch sphere, and
 rotation about the \(\hat{y}\) axis in the Bloch sphere</li>
 </ul></li>
 </ul>
-<div class="note" id="org778f4f3">
+<div class="note" id="orgf7be883">
 <p>
 <b>Exercise 3.20</b>
 Perform and rotations of \(\ket{0}\) about the \(\hat{x}\) axis through
 the angles \(\pi/4\), \(\pi/2\), \(3\pi/4\), \(\pi\), \(5\pi/4\), and
 \(3\pi/2\).
 See Equation
-\eqref{org4000731},
-\eqref{org4e1f5e4},
-\eqref{orgc0bc035}.
+\eqref{orgd31031f},
+\eqref{orgd61a6cc},
+\eqref{org6ae2364}.
 </p>
 <details><summary>Show/hide solution...</summary>
 <p>
@@ -4380,13 +4380,13 @@ Rotations about \(\hat{x}\) are shown in Figure
 </p>
 
 
-<div id="org8dc38b6" class="figure">
+<div id="org5a9980d" class="figure">
 <p><img src="img/RotateXvaried.png" alt="RotateXvaried.png" />
 </p>
 <p><span class="figure-number">Figure 21: </span>Various rotations about \(\hat{x}\).</p>
 </div>
 
-<div id="org620d5a1" class="figure">
+<div id="org5ac2c6f" class="figure">
 <p><img src="img/RotateZvaried.png" alt="RotateZvaried.png" />
 </p>
 <p><span class="figure-number">Figure 22: </span>Various rotations about \(\hat{z}\).</p>
@@ -4416,7 +4416,7 @@ Define the arbitrary axis
 Then, a rotation about \(\hat{\mathbf{n}}\) is given by
 </p>
 \begin{equation}
-\label{orgd63d564}
+\label{orgcca17e8}
 \mathbf{R}(\hat{\mathbf{n}},\theta)=\exp\left(-i\frac{\theta}{2}\hat{\mathbf{n}}\cdot\vec{\sigma}\right),
 \end{equation}
 <p>
@@ -4424,7 +4424,7 @@ where
 </p>
 
 \begin{equation}
-\label{org7660ff5}
+\label{orgecfdd11}
 \vec{\sigma}=\hat{\sigma}_{x}\mathbf{i}+\hat{\sigma}_{y}\mathbf{j}+\hat{\sigma}_{z}\mathbf{k}
 \end{equation}
 <p>
@@ -4432,7 +4432,7 @@ is a vector of Pauli operators, and
 </p>
 
 \begin{equation}
-\label{org07886c1}
+\label{orgfb1a220}
 \hat{\mathbf{n}}\cdot\vec{\sigma}=n_{x}\hat{\sigma}_{x}+n_{y}\hat{\sigma}_{y}+n_{z}\hat{\sigma}_{z}
 \end{equation}
 <p>
@@ -4440,7 +4440,7 @@ is a single-qubit operator.
 </p></li>
 </ul></li>
 </ul>
-<div class="note" id="org84c84da">
+<div class="note" id="org03993df">
 <p>
 <b>Exercise 3.22</b>
 Find \(\hat{\mathbf{n}}\) to perform rotations about the following axes:
@@ -4458,7 +4458,7 @@ If
 \end{equation}
 <p>
 then Equation
-\eqref{org07886c1} becomes
+\eqref{orgfb1a220} becomes
 </p>
 \begin{equation}
   \hat{\mathbf{n}}\cdot\vec{\sigma}=\hat{\sigma}_{x},
@@ -4473,7 +4473,7 @@ rotation becomes
 <p>
 Notice that this is equivalent to the arbitrary rotation through
 \(\theta_{x}\) about \(\hat{x}\) from Equation
-\eqref{orgc0bc035}.<br />
+\eqref{org6ae2364}.<br />
 </p>
 </details></li>
 <li><p>
@@ -4488,7 +4488,7 @@ If
 \end{equation}
 <p>
 then Equation
-\eqref{org07886c1} becomes
+\eqref{orgfb1a220} becomes
 </p>
 \begin{equation}
   \hat{\mathbf{n}}\cdot\vec{\sigma}=\hat{\sigma}_{y},
@@ -4517,7 +4517,7 @@ If
 \end{equation}
 <p>
 then Equation
-\eqref{org07886c1} becomes
+\eqref{orgfb1a220} becomes
 </p>
 \begin{equation}
   {\normalcolor }\hat{\mathbf{n}}\cdot\vec{\sigma}=\hat{\sigma}_{z},
@@ -4598,7 +4598,7 @@ E_{0}=\Braket{\psi_{0}|\hat{H}|\psi_{0}}
 <b>lowest allowed energy</b>, \(E_{0}\)</li>
 </ul></li>
 </ul>
-<div class="note" id="org734435d">
+<div class="note" id="org1486bc4">
 <p>
 <b>Exercise 4.1</b>
 Suppose we pick some \(\ket{\psi}\neq\ket{\psi_{0}}\). How will the
@@ -4674,7 +4674,7 @@ generate a new \(\ket{\psi}\)</li>
 <li>The procedure repeats until it finds a minimum \(\ket{\psi}\).</li>
 </ul></li>
 </ul>
-<div class="note" id="orgc0d05bd">
+<div class="note" id="org2f58769">
 <p>
 <b>Exercise 4.2</b>
 A parametric quantum circuit. Consider the transformation of \(\ket{0}\)
@@ -4682,7 +4682,7 @@ to state \(\ket{\psi}\):
 </p>
 
 \begin{equation}
-\label{orgf19ffc8}
+\label{orge23dbd7}
 \ket{\psi}=\mathbf{R}_{z}\left(\theta_{z}\right)\mathbf{R}_{x}\left(\theta_{x}\right)\ket{0}.
 \end{equation}
 <ol class="org-ol">
@@ -4734,7 +4734,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </code></pre>
 </div>
 
-<div id="org44f05a6" class="figure">
+<div id="orge6d64c2" class="figure">
 <p><img src="img/ExerciseTransform0to1.png" alt="ExerciseTransform0to1.png" />
 </p>
 <p><span class="figure-number">Figure 23: </span>Transform \(\ket{0}\) to \(\ket{1}\) using \(\mathbf{R}_{z}\left(0\right)\mathbf{R}_{x}\left(\pi\right)\).</p>
@@ -4787,7 +4787,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </code></pre>
 </div>
 
-<div id="org0133caf" class="figure">
+<div id="org26f5bd0" class="figure">
 <p><img src="img/ExerciseTransform0toMinus.png" alt="ExerciseTransform0toMinus.png" />
 </p>
 <p><span class="figure-number">Figure 24: </span>Transform \(\ket{0}\) to \(\ket{-}\) using \(\mathbf{R}_{z}\left(3\pi/2\right)\mathbf{R}_{x}\left(\pi/2\right)\).</p>
@@ -4820,11 +4820,11 @@ some other state, \(\ket{\psi}\), called a <b>trial solution</b>
 We often use the symbol \(\mathbf{U}\left(\vec{\theta}\right)\) to
 reference our parametric quantum circuit, so that the process by
 which we transform \(\ket{0}\) to \(\ket{\psi}\) is shown in Figure
-<a href="#orgc4a93e8">25</a>
+<a href="#org3e234fe">25</a>
 </p>
 
 
-<div id="orgc4a93e8" class="figure">
+<div id="org3e234fe" class="figure">
 <p><img src="img/parametric-quantum-circuit.png" alt="parametric-quantum-circuit.png" />
 </p>
 <p><span class="figure-number">Figure 25: </span>An ansatz circuit prepares a trial wave function, \(\ket{\psi}\).</p>
@@ -4847,7 +4847,7 @@ Python packages:
 </ul></li>
 <li>Our first circuit will be nothing more than a quantum wire</li>
 </ul>
-<div class="note" id="org98012cb">
+<div class="note" id="orgd91976f">
 <p>
 <b>Example 4.1</b>
 Build a single quantum wire in qiskit.
@@ -4882,7 +4882,7 @@ qc.draw(output=<span style="color: #CC9393;">'mpl'</span>,style=<span style="col
 </code></pre>
 </div>
 
-<div id="org6f10150" class="figure">
+<div id="org0c34b1a" class="figure">
 <p><img src="img/qiskit-quantum-wire.png" alt="qiskit-quantum-wire.png" />
 </p>
 </div>
@@ -4890,7 +4890,7 @@ qc.draw(output=<span style="color: #CC9393;">'mpl'</span>,style=<span style="col
 
 </div>
 
-<div class="note" id="orgf706abd">
+<div class="note" id="orga98c597">
 <p>
 <b>Example 4.2</b>
 Build a single quantum wire with a NOT gate in qiskit.
@@ -4911,7 +4911,7 @@ qc.draw(output=<span style="color: #CC9393;">'mpl'</span>,style=<span style="col
 </code></pre>
 </div>
 
-<div id="orgc7042ac" class="figure">
+<div id="org684c93f" class="figure">
 <p><img src="img/qiskit-quantum-wire-not.png" alt="qiskit-quantum-wire-not.png" />
 </p>
 </div>
@@ -4919,7 +4919,7 @@ qc.draw(output=<span style="color: #CC9393;">'mpl'</span>,style=<span style="col
 
 </div>
 
-<div class="note" id="org5edee00">
+<div class="note" id="org26b2d8a">
 <p>
 <b>Example 4.3</b>
 Use qiskit to measure the state of the circuit from Example 4.3.
@@ -5007,7 +5007,7 @@ implicit:
 \end{equation}</li>
 </ul></li>
 </ul>
-<div class="note" id="orgaa1a121">
+<div class="note" id="orgbe52098">
 <p>
 <b>Example 5.1</b>
 Tensor products. Let
@@ -5053,7 +5053,7 @@ write \(\ket{\Psi}\) as a 4-element column vector:
 </p>
 
 \begin{equation}
-\label{org80e2f61}
+\label{orgdf11a83}
 \ket{\Psi}\quad\leftrightarrow\quad\left[\begin{array}{c}
 d_{0}c_{0}\\
 d_{0}c_{1}\\
@@ -5123,7 +5123,7 @@ forms a block of \(\hat{A}\otimes\hat{B}\)</li>
 <li>This treatment also applies to vectors, since vectors are matrices
 with a single row or column</li>
 </ul>
-<div class="note" id="org97b7b2f">
+<div class="note" id="orge016274">
 <p>
 <b>Exercise 5.2</b>
 The Kronecker product with vectors.
@@ -5143,7 +5143,7 @@ Take the Kronecker product of the two vectors
 \end{equation}
 <details><summary>Show/hide solution...</summary>
 \begin{equation}
-\label{org18c9d6c}
+\label{org1a701b1}
 \ket{\psi}_{1}\otimes\ket{\psi}_{0}=\left[\begin{array}{c}
       d_{0}\left[\begin{array}{c}
       c_{0}\\
@@ -5167,8 +5167,8 @@ Take the Kronecker product of the two vectors
 \end{equation}
 <p>
 Notice that Equation
-\eqref{org18c9d6c} agrees with our
-result from \eqref{org80e2f61}.<br />
+\eqref{org1a701b1} agrees with our
+result from \eqref{orgdf11a83}.<br />
 </p>
 </details></li>
 <li><p>
@@ -5294,7 +5294,7 @@ subscripts inside the kets and simply write<br />
 </p>
 
 \begin{equation}
-\label{org1dbbc1e}
+\label{orga91cb1a}
 \ket{\Psi}=b_{0}a_{0}\ket{00}+b_{0}a_{1}\ket{01}+b_{1}a_{0}\ket{10}+b_{1}a_{1}\ket{11}.
 \end{equation}
 <ul class="org-ul">
@@ -5321,7 +5321,7 @@ string \(q_{N-1}q_{N-2}\cdots q_{1}q_{0}\), and</li>
 </ul></li>
 </ul></li>
 </ul>
-<div class="note" id="org8239d23">
+<div class="note" id="orga9f3a2a">
 <p>
 <b>Exercise 5.3</b>
 Let a two-qubit state be
@@ -5440,7 +5440,7 @@ system \(A\)</li>
 \(\ket{\psi_{A}}\) and \(\ket{\psi_{B}}\), \(A\) and \(B\) are said to
 have <b>pure</b> states or <b>coherent</b> states.</li>
 </ul>
-<div class="note" id="org74d1df4">
+<div class="note" id="orge46c8d1">
 <p>
 <b>Exercise 5.4</b>
 Let a two-qubit state be
@@ -5695,7 +5695,7 @@ implicit, and use only the subscript, as in the right-hand
 expression.</li>
 </ul></li>
 </ul>
-<div class="note" id="orgcd09ddb">
+<div class="note" id="orgd4d4a1f">
 <p>
 <b>Exercise 5.5</b>
 Consider the state \(\ket{0}\otimes\ket{1}\). Construct an operator that
@@ -5796,7 +5796,7 @@ Finally, we could flip both bits using \(\mathbf{X}\otimes\mathbf{X}\).
 <li>We start with a circuit that flips only qubit 0, leaving qubit 1
 untouched:</li>
 </ul>
-<div class="note" id="orgbad1fc0">
+<div class="note" id="orgde35f9c">
 <p>
 <b>Qiskit Demonstration 5.1</b>
 Build a quantum circuit that transforms the prepared state \(\ket{00}\)
@@ -5842,7 +5842,7 @@ qc.draw(<span style="color: #CC9393;">"mpl"</span>, filename=figname)
 </div>
 
 
-<div id="org83907d8" class="figure">
+<div id="org7684ec9" class="figure">
 <p><img src="img/simple-circuit-I1X0-qiskit-meas.png" alt="simple-circuit-I1X0-qiskit-meas.png" />
 </p>
 <p><span class="figure-number">Figure 28: </span>Two qubits are transformed from \(\ket{00}\) to \(\ket{01}\) using \(\mathbf{1}\otimes\mathbf{X}=\mathbf{1}_{1}\mathbf{X}_{0}\).</p>
@@ -5879,7 +5879,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </pre>
 
 
-<div id="orgb60edef" class="figure">
+<div id="orgd4ad684" class="figure">
 <p><img src="img/simple-circuit-I1X0-histogram.png" alt="simple-circuit-I1X0-histogram.png" />
 </p>
 <p><span class="figure-number">Figure 29: </span>Results of a single-qubit circuit and measurement after transforming the prepared state \(\ket{00}\) to \(\ket{01}\).</p>
@@ -5892,7 +5892,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 <li>Next, we make a circuit that flips only qubit 1, leaving qubit 0
 untouched:</li>
 </ul>
-<div class="note" id="orga4b16c2">
+<div class="note" id="orgfffe4bf">
 <p>
 <b>Qiskit Demonstration 5.2</b>
 Build a quantum circuit that transforms the prepared state \(\ket{00}\)
@@ -5933,7 +5933,7 @@ qc.draw(<span style="color: #CC9393;">"mpl"</span>, filename=figname)
 </div>
 
 
-<div id="org590de42" class="figure">
+<div id="org6f7f4fa" class="figure">
 <p><img src="img/simple-circuit-X1I0-qiskit-meas.png" alt="simple-circuit-X1I0-qiskit-meas.png" />
 </p>
 <p><span class="figure-number">Figure 30: </span>Two qubits are transformed from \(\ket{00}\) to \(\ket{01}\) using \(\mathbf{1}\otimes\mathbf{X}=\mathbf{1}_{1}\mathbf{X}_{0}\).</p>
@@ -5970,7 +5970,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </pre>
 
 
-<div id="orgb3d1d8d" class="figure">
+<div id="org9e4e97d" class="figure">
 <p><img src="img/simple-circuit-X1I0-histogram.png" alt="simple-circuit-X1I0-histogram.png" />
 </p>
 <p><span class="figure-number">Figure 31: </span>Results of a single-qubit circuit and measurement after transforming the prepared state \(\ket{00}\) to \(\ket{01}\).</p>
@@ -5982,7 +5982,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 <ul class="org-ul">
 <li>Next, we give you a programing challenge</li>
 </ul>
-<div class="note" id="orga52f8b5">
+<div class="note" id="org31c5b3d">
 <p>
 <b>Programming Challenge 5.1</b>
 Build a circuit in Qiskit that transforms the prepared state
@@ -6098,7 +6098,7 @@ qc.draw(<span style="color: #CC9393;">"mpl"</span>, filename=figname)
 </div>
 
 
-<div id="orgdcf6dea" class="figure">
+<div id="org7d37e08" class="figure">
 <p><img src="img/prog-challenge-circuit-x5-N3.png" alt="prog-challenge-circuit-x5-N3.png" />
 </p>
 <p><span class="figure-number">Figure 32: </span>This circuit prepares the integer \(x=5\) on \(N=3\) qubits.</p>
@@ -6136,7 +6136,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </pre>
 
 
-<div id="orgc1ff995" class="figure">
+<div id="orgb3d687d" class="figure">
 <p><img src="img/prog-challenge-histogram-x5-N3.png" alt="prog-challenge-histogram-x5-N3.png" />
 </p>
 <p><span class="figure-number">Figure 33: </span>Results of a single-qubit circuit and measurement after transforming the prepared state \(\ket{000}\) to \(\text{\ket{5}}=\ket{101}\).</p>
@@ -6178,7 +6178,7 @@ the control bit and qubit 1 as the target bit, with an operator
 written as \(\mathbf{C}_{01}\)</li>
 </ul></li>
 </ul>
-<div class="note" id="orgb649451">
+<div class="note" id="org193279f">
 <p>
 <b>Example 5.3.1</b>
 Consider the gate \(\mathbf{C}_{01}\).
@@ -6366,6 +6366,22 @@ Input x=3
 {'01': 1024}
 </pre>
 
+<p>
+We show the circuit that applies \(\mathbf{C}_{01}\) to the state
+\(\ket{01}\):
+</p>
+
+<p>
+<img src="img/ckt-cnot-x1-N2.png" alt="ckt-cnot-x1-N2.png" />
+Next, we show the histogram of results from the measurements on this
+circuit:
+</p>
+
+<p>
+<img src="img/hist-cnot-x1-N2.png" alt="hist-cnot-x1-N2.png" />
+If the target bit is 0, we can think of the CNOT as copying the
+control bit to the target bit.<br />
+</p>
 </details></li>
 </ol>
 
@@ -6425,7 +6441,7 @@ Hamiltonian or the Schrödinger equation</li>
 <li>Here, we will model systems of interacting QCA molecules that function
 as circuits, and discern their ground states</li>
 <li>We will work with the simplest of circuits, a row of QCA molecules, as
-illustrated in Figure <a href="#org6de5021">34</a>
+illustrated in Figure <a href="#orgd51dc0a">34</a>
 <ul class="org-ul">
 <li>The molecules are spaced with an even pitch \(a\)</li>
 </ul></li>
@@ -6435,7 +6451,7 @@ illustrated in Figure <a href="#org6de5021">34</a>
 <h4 id="hamiltonian-operators-for-individual-cells"><span class="section-number-4">5.4.1.</span> Hamiltonian Operators for Individual Cells</h4>
 <div class="outline-text-4" id="text-hamiltonian-operators-for-individual-cells">
 
-<div id="org6de5021" class="figure">
+<div id="orgd51dc0a" class="figure">
 <p><img src="img/qca-wire.png" alt="qca-wire.png" />
 </p>
 <p><span class="figure-number">Figure 34: </span>A system of \(N\) QCA molecules acts as a binary wire. A driver cell is labeled as cell 0, and the \(N\) circuit cells are labeled \(k\in\left\{ 1,2,\ldots,N\right\}\). Each cell is a distance \(a\) from its nearest neighbors.</p>
@@ -6447,8 +6463,8 @@ interact
 <li><p>
 Thus, in this limit, only cell 0 is directly influenced by the
 driver, drives a bias given in Equations
-\eqref{orge39a545} and
-\eqref{org7291a93} as the
+\eqref{org2c37862} and
+\eqref{org27f9a6e} as the
 following function of driver polarization, \(P_{0}\):
 </p>
 \begin{equation}
@@ -6461,7 +6477,7 @@ Hamiltonian as
 </p>
 
 \begin{equation}
-\label{org4705043}
+\label{org7eeccf9}
 \hat{H}_{0}=-\gamma\hat{\sigma}_{x}^{\left(0\right)}+\frac{\Delta}{2}\hat{\sigma}_{z}^{\left(0\right)},
 \end{equation}
 <p>
@@ -6482,7 +6498,7 @@ describes charge tunneling in the \(k\)-th cell, but no bias:
 </p>
 
 \begin{equation}
-\label{org2ad29e6}
+\label{orgc3a2b88}
 \hat{H}_{k}=-\gamma\hat{\sigma}_{x}^{\left(k\right)}
 \end{equation}
 <ul class="org-ul">
@@ -6637,13 +6653,13 @@ particular circuit configuration</li>
 <li>Another way to determine the energies is through symmetry</li>
 <li>We will now illustrate this with an example</li>
 </ul>
-<div class="note" id="orgeef7767">
+<div class="note" id="org86021f7">
 <p>
 <b>Exercise 5.6</b>
 </p>
 
 
-<div id="orgb2d55f5" class="figure">
+<div id="org34820d9" class="figure">
 <p><img src="img/driven-binary-wire-N2.png" alt="driven-binary-wire-N2.png" />
 </p>
 <p><span class="figure-number">Figure 35: </span>A driven two-cell QCA a binary wire.</p>
@@ -6659,7 +6675,7 @@ As discussed above, only cell 0 is influcenced by the driver because
 we choose to simplify the problem by considering only
 nearest-neighbor interactions: cell \(k\) interacts only with cells
 \(k\pm1\). Thus, the Hamiltonian for cell 1 is given by Equation
-\eqref{org4705043} and
+\eqref{org7eeccf9} and
 written in matrix form as
 </p>
 \begin{equation}
@@ -6671,7 +6687,7 @@ written in matrix form as
 <p>
 whereas the Hamiltonian for cell 1 is given by
 Equation
-\eqref{org2ad29e6}
+\eqref{orgc3a2b88}
 and is written as a matrix devoid of any direct influence by the
 driver:
 </p>
@@ -6740,7 +6756,7 @@ we need to calculate the energies of interaction in
 the four comptational basis states,
 \(\left\{ \ket{0},\ket{1},\ket{2},\ket{3}\right\}\). These states are
 illustrated in Figure
-<a href="#orgdf08f37">36</a>-<a href="#orgf7e3e87">39</a>.
+<a href="#org22e2a88">36</a>-<a href="#orgb6ab3a8">39</a>.
 The energies we seek are internal to the two-cell quantum system. We
 exclude driver interactions, since the driver is external to the
 quantum system, and its influence appears in the bais for
@@ -6776,7 +6792,7 @@ Since we can choose the zero of the potenial energy of interaction,
 we can set the zero to be infinite separation of charge, which also
 is half-way between the kinked and relaxed states, as illustrated in
 Figure
-<a href="#orgdf08f37">36</a>--<a href="#orgf7e3e87">39</a>.
+<a href="#org22e2a88">36</a>--<a href="#orgb6ab3a8">39</a>.
 Thus, we can write the matrix \(\hat{H}_{\text{int}}\) and write in
 as an outer product of operators:
 </p>
@@ -6795,25 +6811,25 @@ as an outer product of operators:
 \end{equation}
 
 
-<div id="orgdf08f37" class="figure">
+<div id="org22e2a88" class="figure">
 <p><img src="img/driven-binary-wire-N2-ket00.png" alt="driven-binary-wire-N2-ket00.png" />
 </p>
 <p><span class="figure-number">Figure 36: </span>\(\ket{0}=\ket{0}\otimes\ket{0}\)</p>
 </div>
 
-<div id="orgc697ae2" class="figure">
+<div id="org6a95152" class="figure">
 <p><img src="img/driven-binary-wire-N2-ket01.png" alt="driven-binary-wire-N2-ket01.png" />
 </p>
 <p><span class="figure-number">Figure 37: </span>\(\ket{1}=\ket{0}\otimes\ket{1}\)</p>
 </div>
 
-<div id="orgf666064" class="figure">
+<div id="org6f929e1" class="figure">
 <p><img src="img/driven-binary-wire-N2-ket02.png" alt="driven-binary-wire-N2-ket02.png" />
 </p>
 <p><span class="figure-number">Figure 38: </span>\(\ket{2}=\ket{1}\otimes\ket{0}\)</p>
 </div>
 
-<div id="orgf7e3e87" class="figure">
+<div id="orgb6ab3a8" class="figure">
 <p><img src="img/driven-binary-wire-N2-ket03.png" alt="driven-binary-wire-N2-ket03.png" />
 </p>
 <p><span class="figure-number">Figure 39: </span>\(\ket{3}=\ket{1}\otimes\ket{1}\)</p>
@@ -6899,11 +6915,11 @@ straight-forward examples are
 
 </div>
 
-<div class="note" id="orga000b81">
+<div class="note" id="org95277b5">
 <p>
 <b>Exercise 5.7</b>
 Find the Hamiltonian for the driven pair of QCA cells in Figure
-<a href="#orgb2d55f5">35</a>. For simplicity, we consider only
+<a href="#org34820d9">35</a>. For simplicity, we consider only
 nearest-neighbor interactions. That is, the driver only affects cell 0,
 so that the Hamiltonian for cell 0 is as before:
 </p>
@@ -7024,11 +7040,11 @@ Now, we can find the total Hamiltonian,
 
 </div>
 
-<div class="note" id="org7ea852d">
+<div class="note" id="org6049946">
 <p>
 <b>Exercise 5.8</b>
 Find the ground state of the system from Figure
-<a href="#orgb2d55f5">35</a> under the simplifications
+<a href="#org34820d9">35</a> under the simplifications
 \(\Delta\rightarrow0\) and \(\gamma\rightarrow0\). You may assume
 \(E_{k}>0\).
 </p>
@@ -7078,11 +7094,11 @@ combination of states as the ground state:
 
 </div>
 
-<div class="note" id="orgf2a2963">
+<div class="note" id="org6c1a673">
 <p>
 <b>Exercise 5.9</b>
 Find the ground state of the system from Figure
-<a href="#orgb2d55f5">35</a> under the simplifications
+<a href="#org34820d9">35</a> under the simplifications
 \(\Delta\rightarrow0\) and \(\gamma\rightarrow0\), but now with each
 cell experiencing internal bias \(\Delta_{0}\) and external bias,
 \(\Delta_{e}\). For now, let us combine the internal and external bias
@@ -7146,11 +7162,11 @@ need \(\Delta_{t}>E_{k}\).
 
 </div>
 
-<div class="note" id="org3c58bb4">
+<div class="note" id="org6cfb8c2">
 <p>
 <b>Exercise 5.10</b>
 Calculate the response of two double-dot QCA cells to the polarization
-of a single driver, as in Figure <a href="#orgb2d55f5">35</a>.
+of a single driver, as in Figure <a href="#org34820d9">35</a>.
 </p>
 <details><summary>Show/hide solution...</summary>
 <div class="org-src-container">
@@ -7249,7 +7265,7 @@ The kink energy is: 421.71829976708756 meV
 </pre>
 
 
-<div id="orgbc492d6" class="figure">
+<div id="org4f36f1f" class="figure">
 <p><img src="img/two-cell-cell-ground-state.png" alt="two-cell-cell-ground-state.png" />
 </p>
 <p><span class="figure-number">Figure 40: </span>The polarizations of cells 0 and 1 in the driven ground state of a two-cell wire.</p>
@@ -7258,7 +7274,7 @@ The kink energy is: 421.71829976708756 meV
 
 </div>
 
-<div class="note" id="org4e071d2">
+<div class="note" id="orge6d5446">
 <p>
 <b>Exercise 5.11</b>
 </p>
@@ -7266,7 +7282,7 @@ The kink energy is: 421.71829976708756 meV
 <p>
 <img src="img/driven-binary-wire-N3.png" alt="driven-binary-wire-N3.png" />
 Consider a three-cell circuit (i.e., \(N=3\)) as in Figure
-<a href="#orgf9d2f8e">46</a>.
+<a href="#orgc3db28e">48</a>.
 </p>
 <ol class="org-ol">
 <li><p>
@@ -7286,7 +7302,7 @@ only cell 0 is biased by the driver, so we have
 <p>
 The Hamiltonians for cell 1 and cell 2 are of
 the same form, given by Equation
-\eqref{org2ad29e6}:
+\eqref{orgc3a2b88}:
 </p>
 \begin{equation}
    \hat{H}_{1},\hat{H}_{2}=\left[\begin{array}{cc}
@@ -7345,11 +7361,11 @@ being treated in each interaction term.<br />
 
 </div>
 
-<div class="note" id="orgfe7c38c">
+<div class="note" id="orge7df995">
 <p>
 <b>Exercise 5.12</b>
 Find the ground state of the three-cell system from Figure
-<a href="#orgf9d2f8e">46</a> under the simplifications
+<a href="#orgc3db28e">48</a> under the simplifications
 \(\Delta\rightarrow0\) and \(\gamma\rightarrow0\), but now with each
 cell experiencing internal bias \(\Delta_{0}\) and external bias,
 \(\Delta_{e}\). For now, let us combine the internal and external bias
@@ -7549,7 +7565,7 @@ respectively:
 Then we can write the product state \(\ket{\Psi}\) as:
 </p>
 \begin{equation}
-\label{org295ba7b}
+\label{org5232da3}
 \ket{\Psi}=\sum_{b,a}\beta_{b}\alpha_{a}\ket{b}\ket{a}
 \end{equation}
 <p>
@@ -7641,7 +7657,7 @@ and
 <li>From now on, we'll drop the superscript \(\left(\text{r}\right)\) for
 simplicity.</li>
 </ul>
-<div class="note" id="org964bc6d">
+<div class="note" id="org318ebde">
 <p>
 <b>Exercise 5.13</b>
 Consider the general two-qubit state for qubits labeled \(B\) and \(A\):
@@ -7776,7 +7792,7 @@ uncertainty in the system, and it is defined as
 </p>
 
 \begin{equation}
-\label{orgac106c5}
+\label{orgc4c5e07}
 S_{S}=-\sum_{x}p(x)\log_{10}\left(p(x)\right),
 \end{equation}
 <p>
@@ -7784,7 +7800,7 @@ where the sum is over all the possible outcomes \(x\), and
 \(p\left(x\right)\) is the probability of outcome \(x\)
 </p></li>
 </ul>
-<div class="note" id="org1f8935f">
+<div class="note" id="org2f790ab">
 <p>
 <b>Exercise 5.14</b>
 Suppose we had rigged a coin toss, and we knew that there is a 100%
@@ -7814,7 +7830,7 @@ S_{s}=-0\cdot\log_{10}\left(p(0)\right)-1\cdot\log_{10}\left(p(1)\right)=0.
 <li>complete knowledge about the outcome of the system</li>
 </ul></li>
 </ul>
-<div class="note" id="orgc7ba79b">
+<div class="note" id="org5ff3a28">
 <p>
 <b>Exercise 5.15</b>
 Suppose we have a fair coin toss, and the outcome is completely random:
@@ -7848,11 +7864,11 @@ entropy as an uncertainty in bits. Thus, we use
 </p>
 
 \begin{equation}
-\label{orgae3aacc}
+\label{org21c2b5b}
 S_{S}=-\sum_{x}p(x)\log_{2}\left(p(x)\right),
 \end{equation}</li>
 </ul>
-<div class="note" id="orgf9bec30">
+<div class="note" id="orgd485d07">
 <p>
 <b>Exercise 5.16</b>
 Repeat Exercise 5.15, but this time, calculate entropy in bits.
@@ -7938,7 +7954,7 @@ S_{VN}=-\sum_{i}\rho_{ii}\ln\rho_{ii}
 Shannon entropy applied to the diagonal of the density matrix</li>
 </ul></li>
 </ul>
-<div class="note" id="orgfd723ec">
+<div class="note" id="org9082cb8">
 <p>
 <b>Exercise 5.17</b>
 Consider the two-qubit state for qubits 1 and 0:
@@ -8039,7 +8055,7 @@ are disentangled from one another.<br />
 
 </div>
 
-<div class="note" id="orgb8776b5">
+<div class="note" id="org763432c">
 <p>
 <b>Exercise 5.18</b>
 Consider the two-qubit state for qubits 1 and 0:
@@ -8149,7 +8165,7 @@ probability is \(1/2\). For each density matrix, we have
 will simply work with \(S_{VN}\), and we drop the subscript so we can
 just write \(S\)</li>
 </ul>
-<div class="note" id="org072716e">
+<div class="note" id="org2b0b1ae">
 <p>
 <b>Exercise 5.19</b>
 Write and test a function to calculate the entropy of a density matrix.
@@ -8338,7 +8354,7 @@ uncertainty in the system, and it is defined as
 </p>
 
 \begin{equation}
-\label{orgf1b3309}
+\label{org94e5d29}
 S_{S}=-\sum_{x}p(x)\log_{10}\left(p(x)\right),
 \end{equation}
 <p>
@@ -8346,7 +8362,7 @@ where the sum is over all the possible outcomes \(x\), and
 \(p\left(x\right)\) is the probability of outcome \(x\)
 </p></li>
 </ul>
-<div class="note" id="orgf569eb1">
+<div class="note" id="orgbba054c">
 <p>
 <b>Exercise 5.14</b>
 Suppose we had rigged a coin toss, and we knew that there is a 100%
@@ -8376,7 +8392,7 @@ S_{s}=-0\cdot\log_{10}\left(p(0)\right)-1\cdot\log_{10}\left(p(1)\right)=0.
 <li>complete knowledge about the outcome of the system</li>
 </ul></li>
 </ul>
-<div class="note" id="orge38d1b0">
+<div class="note" id="orgbccfb43">
 <p>
 <b>Exercise 5.15</b>
 Suppose we have a fair coin toss, and the outcome is completely random:
@@ -8410,11 +8426,11 @@ entropy as an uncertainty in bits. Thus, we use
 </p>
 
 \begin{equation}
-\label{orgb8e7c7e}
+\label{orgc2f3396}
 S_{S}=-\sum_{x}p(x)\log_{2}\left(p(x)\right),
 \end{equation}</li>
 </ul>
-<div class="note" id="org1bdd8db">
+<div class="note" id="org41c7bd8">
 <p>
 <b>Exercise 5.16</b>
 Repeat Exercise 5.15, but this time, calculate entropy in bits.
@@ -8501,7 +8517,7 @@ S_{VN}=-\sum_{i}\rho_{ii}\ln\rho_{ii}
 Shannon entropy applied to the diagonal of the density matrix</li>
 </ul></li>
 </ul>
-<div class="note" id="org0103c15">
+<div class="note" id="orge807e0d">
 <p>
 <b>Exercise 5.17</b>
 Consider the two-qubit state for qubits 1 and 0:
@@ -8602,7 +8618,7 @@ are disentangled from one another.<br />
 
 </div>
 
-<div class="note" id="org363e5c8">
+<div class="note" id="org479c2b2">
 <p>
 <b>Exercise 5.18</b>
 Consider the two-qubit state for qubits 1 and 0:
@@ -8712,7 +8728,7 @@ probability is \(1/2\). For each density matrix, we have
 will simply work with \(S_{VN}\), and we drop the subscript so we can
 just write \(S\)</li>
 </ul>
-<div class="note" id="orged18781">
+<div class="note" id="orge71ab42">
 <p>
 <b>Exercise 5.19</b>
 Write and test a function to calculate the entropy of a density matrix.
@@ -8892,7 +8908,7 @@ and the states
 are two-qubit states of maximal entanglement.
 </p></li>
 </ul>
-<div class="note" id="orga12280e">
+<div class="note" id="orgffdc865">
 <p>
 <b>Exercise 5.20</b>
 Design a quantum circuit to transform \(\ket{00}\) into
@@ -8904,7 +8920,7 @@ We can use the following circuit:
 </p>
 
 
-<div id="orgd45e77a" class="figure">
+<div id="org5857ffd" class="figure">
 <p><img src="img/Bell-Circuit-00.png" alt="Bell-Circuit-00.png" />
 </p>
 <p><span class="figure-number">Figure 41: </span>This circuit transforms \(\ket{00}\) into \(\ket{\Phi^{+}}\).</p>
@@ -8989,7 +9005,7 @@ os.chdir(homedir)
 
 </div>
 
-<div class="note" id="org8113cfa">
+<div class="note" id="org79dc551">
 <p>
 <b>Exercise 5.21</b>
 Design a quantum circuit to transform \(\ket{00}\) into
@@ -9001,7 +9017,7 @@ We can use the following circuit:
 </p>
 
 
-<div id="org5016c3f" class="figure">
+<div id="orgc5679d1" class="figure">
 <p><img src="img/Bell-Circuit-01.png" alt="Bell-Circuit-01.png" />
 </p>
 <p><span class="figure-number">Figure 42: </span>This circuit transforms \(\ket{00}\) into \(\ket{\Phi^{-}}\).</p>
@@ -9086,7 +9102,7 @@ os.chdir(homedir)
 
 </div>
 
-<div class="note" id="orga94b931">
+<div class="note" id="org62718a3">
 <p>
 <b>Exercise 5.22</b>
 Design a quantum circuit to transform \(\ket{00}\) into
@@ -9098,7 +9114,7 @@ We can use the following circuit:
 </p>
 
 
-<div id="orgc30995e" class="figure">
+<div id="org6839c3b" class="figure">
 <p><img src="img/Bell-Circuit-02.png" alt="Bell-Circuit-02.png" />
 </p>
 <p><span class="figure-number">Figure 43: </span>This circuit transforms \(\ket{00}\) into \(\ket{\Psi^{+}}\).</p>
@@ -9183,7 +9199,7 @@ os.chdir(homedir)
 
 </div>
 
-<div class="note" id="org55b02ec">
+<div class="note" id="orgfbd7b4b">
 <p>
 <b>Exercise 5.23</b>
 Design a quantum circuit to transform \(\ket{00}\) into
@@ -9195,7 +9211,7 @@ We can use the following circuit:
 </p>
 
 
-<div id="orgecf98a1" class="figure">
+<div id="org81cedfb" class="figure">
 <p><img src="img/Bell-Circuit-03.png" alt="Bell-Circuit-03.png" />
 </p>
 <p><span class="figure-number">Figure 44: </span>This circuit transforms \(\ket{00}\) into \(\ket{\Psi^{-}}\).</p>
@@ -9384,9 +9400,9 @@ os.chdir(homedir)
 <div class="outline-text-4" id="text-an-isolated-qca-cell">
 <ul class="org-ul">
 <li>Here, we consider an example of the time-dependent Schrödinger
-equation from Equation \eqref{org35d5054}</li>
+equation from Equation \eqref{org17a79bd}</li>
 </ul>
-<div class="note" id="orge075af7">
+<div class="note" id="orgb98f513">
 <p>
 <b>Exercise 7.1</b>
 Find \(\ket{\psi\left(t\right)}\) for a QCA cell prepared in state
@@ -9397,7 +9413,7 @@ Find \(\ket{\psi\left(t\right)}\) for a QCA cell prepared in state
 <p>
 Assuming a constant Hamiltonian, \(\hat{H}\), e will use the solution of
 Equation
-\eqref{org0816d34}.
+\eqref{org211f2eb}.
 It can be shown that for \(\hat{H}=-\gamma\mathbf{X}\), the time
 evolution operator is given by
 </p>
@@ -9459,7 +9475,7 @@ computational basis states in what is called a Rabi oscillation.
 
 </div>
 
-<div class="note" id="orgda955ed">
+<div class="note" id="orgab2629d">
 <p>
 <b>Exercise 7.2</b>
 Find \(\ket{\psi\left(t\right)}\) for a QCA cell prepared in state
@@ -9473,7 +9489,7 @@ The code below calculates the time dynamics of
 \(\ket{\psi\left(t\right)}\) using a FOR loop. At each time step, we
 extract the polarization, \(-\Braket{\mathbf{Z}}\), and the total
 energy, \(\Braket{\hat{H}}\). The results are shown in Figure
-<a href="#org1766acd">45</a>.
+<a href="#orgb71e2e1">45</a>.
 </p>
 <details><summary>Show/hide code ...</summary>
 <div class="org-src-container">
@@ -9567,7 +9583,7 @@ Saved file as img/cell-rabi-osc.png
 </details>
 <div class="org-center">
 
-<div id="org1766acd" class="figure">
+<div id="orgb71e2e1" class="figure">
 <p><img src="img/cell-rabi-osc.png" alt="cell-rabi-osc.png" />
 </p>
 <p><span class="figure-number">Figure 45: </span>Oscillation of an isolated QCA cell as calculated using the code of above.</p>
@@ -9607,7 +9623,7 @@ energies</li>
 <li>We can pick the zero of potential energy to be anything</li>
 <li>In this case, we chose \(0\) as the average energy of states
 \(\ket{0}\) and \(\ket{1}\) way back in Equation
-\eqref{org5ab1db4}, and there is no bias
+\eqref{org8e0ef60}, and there is no bias
 (\(\Delta=0\)) for the isolated cell</li>
 <li>Thus, both \(\ket{0}\) and \(\ket{1}\) have an energy of 0</li>
 <li>We started with \(E\left(0\right)=0\), and so our closed system is
@@ -9620,7 +9636,7 @@ fixed</li>
 <div id="outline-container-a-pair-of-qca-cells" class="outline-4">
 <h4 id="a-pair-of-qca-cells"><span class="section-number-4">7.1.2.</span> A Pair of QCA Cells</h4>
 <div class="outline-text-4" id="text-a-pair-of-qca-cells">
-<div class="note" id="org91d8c3c">
+<div class="note" id="org39faa23">
 <p>
 <b>Exercise 7.3</b>
 Repeat Exercise 7.2, but this time do it for an interacting but isolated
@@ -9630,7 +9646,7 @@ pair of QCA cells.
 <p>
 This Python script calculates the time-evolution of an unbiased,
 isolated pair of QCA cells. The results are shown in Figure
-<a href="#orgd692df2">46</a>.
+<a href="#org8eb3184">46</a>.
 </p>
 <details><summary>Show/hide code ...</summary>
 <div class="org-src-container">
@@ -9737,7 +9753,7 @@ Saved file as img/cell-pair-osc.png
 
 </details>
 
-<div id="orgd692df2" class="figure">
+<div id="org8eb3184" class="figure">
 <p><img src="img/cell-pair-osc.png" alt="cell-pair-osc.png" />
 </p>
 <p><span class="figure-number">Figure 46: </span>Oscillation of an isolated QCA cell as calculated using the code above.</p>
@@ -9758,7 +9774,7 @@ equation,
 </p>
 
 \begin{equation}
-\label{org266f583}
+\label{org7200da4}
 \frac{d\hat{\rho}}{dt}=-\frac{i}{\hbar}\left[\hat{H},\hat{\rho}\right],
 \end{equation}
 <p>
@@ -9766,13 +9782,13 @@ where \(\left[\hat{A},\hat{B}\right]\) is the commutator:
 </p>
 
 \begin{equation}
-\label{org870aa15}
+\label{org4c086e1}
 \left[\hat{A},\hat{B}\right]=\hat{A}\hat{B}-\hat{B}\hat{A}
 \end{equation}</li>
-<li>Though Equation \eqref{org266f583} is
-equivalent to Equation \eqref{org35d5054} as a description of a
+<li>Though Equation \eqref{org7200da4} is
+equivalent to Equation \eqref{org17a79bd} as a description of a
 closed quantum system, our interest in Equation
-\eqref{org266f583} lies in the fact
+\eqref{org7200da4} lies in the fact
 that it may be extended to model open systems.</li>
 </ul>
 </div>
@@ -9785,7 +9801,7 @@ that integrates solutions to not just matrix differential equations,
 but also complex matrix differential equations</li>
 <li>The <code>odeintw</code> package provides these capabilities</li>
 </ul>
-<div class="note" id="org19b848f">
+<div class="note" id="org087c703">
 <p>
 <b>Exercise 7.4</b>
 Use Python to solve the quantum Liouville equation for the dynamics of
@@ -9796,7 +9812,7 @@ dynamics calculated using the Schrödinger equation.
 <details><summary>Show/hide solution ...</summary>
 <p>
 The code given below is one approach to this problem. Results are shown
-in Figure <a href="#org12f9183">47</a>, in which we see that the
+in Figure <a href="#org24cda73">47</a>, in which we see that the
 quantum Liouville model produces the same result as the Schrödinger
 model.
 </p>
@@ -9938,7 +9954,7 @@ plt.close(<span style="color: #CC9393;">"all"</span>)
 
 </details>
 
-<div id="org12f9183" class="figure">
+<div id="org24cda73" class="figure">
 <p><img src="img/qca-quantLiouville-Pt.png" alt="qca-quantLiouville-Pt.png" />
 </p>
 <p><span class="figure-number">Figure 47: </span>A state vector model matches a density operator model of the dynamics of an isolated QCA cell. The code that produced this is given in the code listing above.</p>
@@ -9976,7 +9992,7 @@ so that we can write
 </p>
 
 \begin{equation}
-\label{org7ce80bf}
+\label{org79182d5}
 \hat{H}\psi_{n}\left(x\right)=E_{n}\psi_{n}\left(x\right)
 \end{equation}
 <ul class="org-ul">
@@ -9984,7 +10000,7 @@ so that we can write
 We may also write this using Dirac's bra-ket formalism:
 </p>
 \begin{equation}
-\label{orgb96898d}
+\label{orgfa89a44}
 \hat{H}\ket{\psi_{n}}=E_{n}\ket{\psi_{n}}
 \end{equation}</li>
 </ul></li>
@@ -10026,7 +10042,7 @@ superposition of eigenstates:
 </p>
 
 \begin{equation}
-\label{org9fbdd5c}
+\label{org48d5bf5}
 \psi\left(x\right)=\sum_{n=0}^{\infty}c_{n}\psi_{n}\left(x\right)
 \end{equation}
 <ul class="org-ul">
@@ -10074,7 +10090,7 @@ We can write the position and momentum operators in terms of
 </p>
 
 \begin{equation}
-\label{orgec48862}
+\label{org356b6c4}
 \begin{aligned}
 \hat{x} & =\sqrt{\frac{\hbar}{2m\omega}}\left(\hat{a}^{\dagger}+\hat{a}\right),\\
 \hat{p} & =\sqrt{\frac{\hbar m\omega}{2}}\left(\hat{a}^{\dagger}-\hat{a}\right)
@@ -10086,7 +10102,7 @@ The operator \(\hat{a}\) transforms an eigenstate
 </p>
 
 \begin{equation}
-\label{org469898a}
+\label{org2cf9c53}
 \hat{a}\psi_{n}\left(x\right)=\begin{cases}
 \sqrt{n}\psi_{n-1}\left(x\right), & n>0\\
 0, & n=0
@@ -10103,7 +10119,7 @@ The operator \(\hat{a}^{\dagger}\) transforms an eigenstate
 </p>
 
 \begin{equation}
-\label{orgc399ccc}
+\label{orga36aaa7}
 \hat{a}^{\dagger}\psi_{n}\left(x\right)=\sqrt{n+1}\psi_{n+1}\left(x\right)
 \end{equation}
 <ul class="org-ul">
@@ -10118,7 +10134,7 @@ Consider the action of \(\hat{a}^{\dagger}\hat{a}\) on a state
 </p>
 
 \begin{equation}
-\label{orgcbcfdc5}
+\label{org7314d69}
 \hat{a}^{\dagger}\hat{a}\psi_{n}\left(x\right)=\sqrt{n}\hat{a}^{\dagger}\psi_{n-1}\left(x\right)=n\psi_{n}\left(x\right)
 \end{equation}
 <ul class="org-ul">
@@ -10130,7 +10146,7 @@ Thus, we define \(\hat{a}^{\dagger}\hat{a}\) as the number operator,
 </p>
 
 \begin{equation}
-\label{org99550d2}
+\label{org59d93a1}
 \hat{n}=\hat{a}^{\dagger}\hat{a}
 \end{equation}</li>
 <li>The integer \(n\) is also called the occupation number, because it
@@ -10264,7 +10280,7 @@ basis:
 \hat{H}=\hbar\omega\left(\hat{a}^{\dagger}\hat{a}+\frac{1}{2}\hat{I}\right)
 \end{equation}</li>
 </ul>
-<div class="note" id="org51d0f86">
+<div class="note" id="org098dac9">
 <p>
 <b>Exercise 8.1</b>
 Write Python code to form the raising and lowering operators of a
@@ -10373,7 +10389,7 @@ The code given below is one approach to this problem.
 </code></pre>
 </div>
 
-<pre class="example" id="org16950fd">
+<pre class="example" id="orgfbe01d8">
 Lowering operator in the energy basis:
 [[0.         1.         0.         0.         0.         0.        ]
  [0.         0.         1.41421356 0.         0.         0.        ]
@@ -10420,7 +10436,7 @@ because they represents the eigenstates in the energy basis</li>
 <li>To do this, we can:
 <ul class="org-ul">
 <li>form the position operator in the energy basis using Equation
-\eqref{orgec48862}</li>
+\eqref{org356b6c4}</li>
 <li>calculate the eigenvectors of the position operator in the energy
 basis</li>
 <li>form the eigenvectors into a matrix
@@ -10438,7 +10454,7 @@ energy-basis states or operators to the position basis</li>
 <div id="outline-container-the-position-basis-representation-for-the-qho" class="outline-4">
 <h4 id="the-position-basis-representation-for-the-qho"><span class="section-number-4">8.1.2.</span> The Position-Basis Representation for the QHO</h4>
 <div class="outline-text-4" id="text-the-position-basis-representation-for-the-qho">
-<div class="note" id="org24560af">
+<div class="note" id="org3a5170b">
 <p>
 <b>Exercise 8.2</b>
 Plot probability distributions for the ground state and the first two
@@ -10450,7 +10466,7 @@ excited states in both the energy basis and the position basis. Use
 <p>
 The code given below is one approach to this problem. Our result is
 given in Figure
-<a href="#orge8e39b1">48</a>.
+<a href="#org6efc39a">48</a>.
 </p>
 <details><summary>Show/hide code ...</summary>
 <div class="org-src-container">
@@ -10568,7 +10584,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 
 </details>
 
-<div id="orge8e39b1" class="figure">
+<div id="org6efc39a" class="figure">
 <p><img src="img/QHO-ExerciseTransformBasis.png" alt="QHO-ExerciseTransformBasis.png" />
 </p>
 <p><span class="figure-number">Figure 48: </span>Probability distributions are plotted for the ground state, first excited state, and second excited state. Each row of subplots shows an eigenstate of \(\hat{H}\). The top row shows the ground state. In the energy basis, only the ground state is occupied. A spatial distribution indicates a probability distribution peaked at the center, \(X=0/X_{o}\). The middle row shows the first excited state, and the bottom row shows the second excited state. Notice that the eigenstates are well-defined in energy space, but distributed over several position values in position space. The code that produced this is given in below.</p>
@@ -10618,7 +10634,7 @@ Notice that
 Thus, our time evolution becomes
 </p>
 \begin{equation}
-\label{org4eebc49}
+\label{orga12e9bb}
 \begin{aligned}
 \ket{\psi\left(t\right)} & =\sum_{k=0}^{\infty}\frac{1}{k!}\left(-\frac{it}{\hbar}\right)^{k}E_{n}^{k}\ket{\psi_{n}}=\left(\sum_{k=0}^{\infty}\frac{1}{k!}\left(-\frac{it}{\hbar}\right)^{k}E_{n}^{k}\right)\ket{\psi_{n}}\nonumber \\
 & =e^{-itE_{n}/\hbar}\ket{\psi_{n}}
@@ -10651,7 +10667,7 @@ form of \(\psi_{n}\left(x,t\right)\)
 <li>We can form noneigenstates of \(\hat{H}\) by making superpositions of
 eigenstates.</li>
 </ul>
-<div class="note" id="org1fe20cf">
+<div class="note" id="org9c9b80a">
 <p>
 <b>Exercise 8.3</b>
 Find the probability distribution of
@@ -10684,7 +10700,7 @@ a time-dependent probability distribution.
 <div id="outline-container-time-dependence-of-various-initial-conditions" class="outline-4">
 <h4 id="time-dependence-of-various-initial-conditions"><span class="section-number-4">8.2.3.</span> Time Dependence of Various initial Conditions</h4>
 <div class="outline-text-4" id="text-time-dependence-of-various-initial-conditions">
-<div class="note" id="org8e9db1d">
+<div class="note" id="orgad13778">
 <p>
 <b>Exercise 8.4</b>
 Find the probability distribution of a system prepared in the initial
@@ -10708,7 +10724,7 @@ Apply the time evolution operator:
 
 </div>
 
-<div class="note" id="org291da61">
+<div class="note" id="orgef1ce15">
 <p>
 <b>Exercise 8.5</b>
 Plot the time-dependent probability distributions over position and
@@ -10717,17 +10733,17 @@ states:
 </p>
 
 \begin{equation}
-\label{org7d4c504}
+\label{orgf98ab82}
 \psi_{a}\left(x,0\right)=\psi_{2}\left(x\right)
 \end{equation}
 
 \begin{equation}
-\label{org19ec5e7}
+\label{org760b737}
 \psi_{b}\left(x,0\right)=\frac{1}{\sqrt{2}}\left(\psi_{1}\left(x\right)+\psi_{2}\left(x\right)\right),\;\text{and}
 \end{equation}
 
 \begin{equation}
-\label{orgc26d5ec}
+\label{orgb6109a9}
 \psi_{c}\left(x,0\right)=D\left(\alpha\right)\psi_{0}\left(x\right),
 \end{equation}
 <p>
@@ -10745,7 +10761,7 @@ it behaves like a classical oscillator.
 <details><summary>Show/hide solution ...</summary>
 <p>
 The instructor solution is given below, with results plotted in Figure
-<a href="#orgc6c15ff">49</a>.
+<a href="#org95eb64c">49</a>.
 </p>
 <details><summary>Show/hide code ...</summary>
 <div class="org-src-container">
@@ -10958,10 +10974,10 @@ plt.savefig(figname)
 
 </details>
 
-<div id="orgc6c15ff" class="figure">
+<div id="org95eb64c" class="figure">
 <p><img src="../../../../Research/QuantComp/QMechQInfo/lyx/img/qho_evolution_vari_ic.png" alt="qho_evolution_vari_ic.png" />
 </p>
-<p><span class="figure-number">Figure 49: </span>Probability distributions are plotted for the ground states defined in Equations \eqref{org7d4c504}-\eqref{orgc26d5ec}. The top row is for \(\psi_{a}\left(x,0\right)=\psi_{n}\left(x\right)\) ; the middle row is for a linear combination of eigenstates; and the bottom row is for a Glauber state as the initial condition. The expectation value of energy or position is plotted in white. The code that produced this is given in the code above.</p>
+<p><span class="figure-number">Figure 49: </span>Probability distributions are plotted for the ground states defined in Equations \eqref{orgf98ab82}-\eqref{orgb6109a9}. The top row is for \(\psi_{a}\left(x,0\right)=\psi_{n}\left(x\right)\) ; the middle row is for a linear combination of eigenstates; and the bottom row is for a Glauber state as the initial condition. The expectation value of energy or position is plotted in white. The code that produced this is given in the code above.</p>
 </div>
 </details>
 
@@ -10996,7 +11012,7 @@ formalism
 </ul></li>
 <li><p>
 Code that does this calculation is provided below. Results are shown
-in Figures <a href="#org6b6e78c">50</a> and <a href="#orgf26b60c">51</a>
+in Figures <a href="#org9e4a959">50</a> and <a href="#org78feaca">51</a>
 </p>
 <div class="org-src-container">
 <pre class="src src-python"><code>
@@ -11160,24 +11176,24 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 
 <li>We can make some observations:
 <ul class="org-ul">
-<li>Figure <a href="#org6b6e78c">50</a> shows that the time dynamics
+<li>Figure <a href="#org9e4a959">50</a> shows that the time dynamics
 according to the Schrödinger equation match those of the quantum
 Liouville equation</li>
 <li><p>
 These dynamics describe a closed system, where the energy is
 conserved within the system, as shown in Figure
-<a href="#orgf26b60c">51</a>
+<a href="#org78feaca">51</a>
 </p>
 
 
-<div id="org6b6e78c" class="figure">
+<div id="org9e4a959" class="figure">
 <p><img src="img/qho_class_test_evolution_unitary_vs_ODE_XPD.png" alt="qho_class_test_evolution_unitary_vs_ODE_XPD.png" />
 </p>
 <p><span class="figure-number">Figure 50: </span>Dynamics calculated using the quantum Liouville equation match those calculated using the Schrödinger equation. This result is shown in the position basis.</p>
 </div>
 
 
-<div id="orgf26b60c" class="figure">
+<div id="org78feaca" class="figure">
 <p><img src="img/qho_class_test_evolution_unitary_vs_ODE_EPD.png" alt="qho_class_test_evolution_unitary_vs_ODE_EPD.png" />
 </p>
 <p><span class="figure-number">Figure 51: </span>Dynamics calculated using the quantum Liouville equation match those calculated using the Schrödinger equation. This result is shown in the energy basis.</p>
@@ -11196,7 +11212,7 @@ Lindblad equation
 </p>
 
 \begin{equation}
-\label{org87e8ef4}
+\label{org63a6579}
 \frac{d\hat{\rho}}{dt}=-\frac{i}{\hbar}\left[\hat{H},\hat{\rho}\right]+\sum_{j}\hat{L}_{j}\hat{\rho}\hat{L}_{j}^{\dagger}-\frac{1}{2}\left\{ \hat{L}_{j}^{\dagger}\hat{L}_{j},\hat{\rho}\right\} ,
 \end{equation}
 <p>
@@ -11208,22 +11224,22 @@ Lindblad operators or dissipation channels
 density operator</li>
 <li>This is a matrix differential equation, like the quantum Liouville
 equation [see Equation
-\eqref{org266f583}].</li>
+\eqref{org7200da4}].</li>
 <li>The Lindblad equation contains a term called the Liouvillian, which
 is the right-hand side of Equation
-\eqref{org266f583}
+\eqref{org7200da4}
 <ul class="org-ul">
 <li>This part is said to be the unitary part or the Liouvillian part</li>
 <li>It is responsible for the unitary (closed-system) dynamics of a
 quantum state</li>
 </ul></li>
 <li><p>
-Equation \eqref{org87e8ef4} also has an additional
+Equation \eqref{org63a6579} also has an additional
 term, called the Lindbladian or the dissipator:
 </p>
 
 \begin{equation}
-\label{orgebdfb9f}
+\label{orgf074370}
 \mathcal{D}=\sum_{j}\hat{L}_{j}\hat{\rho}\hat{L}_{j}^{\dagger}-\frac{1}{2}\left\{ \hat{L}_{j}^{\dagger}\hat{L}_{j},\hat{\rho}\right\}
 \end{equation}
 <ul class="org-ul">
@@ -11274,8 +11290,8 @@ find the system in its ground state</li>
 </ul></li>
 <li>The code below calculates the time evolution of a QHO under
 relaxation, and results are shown in Figures
-<a href="#org79cf52a">52</a> (position basis) and
-<a href="#orga9ff6c9">53</a> (energy basis)</li>
+<a href="#orgf1b6107">52</a> (position basis) and
+<a href="#orgfb4550d">53</a> (energy basis)</li>
 </ul>
 <details><summary>Show/hide code ...</summary>
 <div class="org-src-container">
@@ -11444,7 +11460,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </code></pre>
 </div>
 
-<pre class="example" id="org44c1c0d">
+<pre class="example" id="org5b9a49c">
 
 [[./img/qho_class_test_evolution_unitary_PD.png]]
 &lt;class 'numpy.ndarray'&gt;
@@ -11454,18 +11470,18 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 
 [[./img/qho_unitary_vs_lind_EPD.png]]
 
-Code executed at 2026-11-30 17:05:22.949795
+Code executed at 2026-12-02 09:34:44.570569
 </pre>
 </details>
 
-<div id="org79cf52a" class="figure">
+<div id="orgf1b6107" class="figure">
 <p><img src="img/qho_unitary_vs_lind_XPD.png" alt="qho_unitary_vs_lind_XPD.png" />
 </p>
 <p><span class="figure-number">Figure 52: </span>The QHO modeled using the quantum Liouville equation behaves as a closed-system (top), in which oscillations persist forever. In the case of Lindblad evolution, however, damping is evident as oscillations decrease in amplitude with time (bottom).</p>
 </div>
 
 
-<div id="orga9ff6c9" class="figure">
+<div id="orgfb4550d" class="figure">
 <p><img src="img/qho_unitary_vs_lind_EPD.png" alt="qho_unitary_vs_lind_EPD.png" />
 </p>
 <p><span class="figure-number">Figure 53: </span>In the energy basis, Liouvillian evolution conserves energy, but an exponential decrease in energy is evident in the open system modeled using the Lindblad equation.</p>
@@ -11501,8 +11517,8 @@ previous case</li>
 </ul></li>
 <li>The code below calculates the time evolution of a QHO under
 thermalization, and results are shown in Figures
-<a href="#org79cf52a">52</a> (position basis) and
-<a href="#orga9ff6c9">53</a> (energy basis)</li>
+<a href="#orgf1b6107">52</a> (position basis) and
+<a href="#orgfb4550d">53</a> (energy basis)</li>
 </ul>
 <details><summary>Show/hide code ...</summary>
 <div class="org-src-container">
@@ -11671,7 +11687,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </code></pre>
 </div>
 
-<pre class="example" id="orgba82fe8">
+<pre class="example" id="org71f5da6">
 
 [[./img/qho_class_test_evolution_unitary_PD.png]]
 &lt;class 'numpy.ndarray'&gt;
@@ -11681,18 +11697,18 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 
 [[./img/qho_unitary_vs_lind_EPD-thermal.png]]
 
-Code executed at 2026-11-30 17:05:25.801761
+Code executed at 2026-12-02 09:34:47.227637
 </pre>
 </details>
 
-<div id="org7ba15e3" class="figure">
+<div id="orgfb84b31" class="figure">
 <p><img src="img/qho_unitary_vs_lind_XPD-thermal.png" alt="qho_unitary_vs_lind_XPD-thermal.png" />
 </p>
 <p><span class="figure-number">Figure 54: </span>The QHO modeled using the quantum Liouville equation behaves as a closed-system (top), in which oscillations persist forever. In the case of Lindblad evolution, however, damping is evident as oscillations decrease in amplitude with time (bottom).</p>
 </div>
 
 
-<div id="org594c6ad" class="figure">
+<div id="orgea20ea4" class="figure">
 <p><img src="img/qho_unitary_vs_lind_EPD-thermal.png" alt="qho_unitary_vs_lind_EPD-thermal.png" />
 </p>
 <p><span class="figure-number">Figure 55: </span>In the energy basis, Liouvillian evolution conserves energy, but an exponential decrease in energy is evident in the open system modeled using the Lindblad equation. Here, the thermalization</p>
@@ -11706,9 +11722,9 @@ Code executed at 2026-11-30 17:05:25.801761
 <li>It may not be evident how the dynamics of dissipation (relaxation)
 differ from thermalization
 <ul class="org-ul">
-<li>After all, Figures <a href="#org79cf52a">52</a> and
-<a href="#orga9ff6c9">53</a> are very similar to Figures
-<a href="#org7ba15e3">54</a> and <a href="#org594c6ad">55</a>.</li>
+<li>After all, Figures <a href="#orgf1b6107">52</a> and
+<a href="#orgfb4550d">53</a> are very similar to Figures
+<a href="#orgfb84b31">54</a> and <a href="#orgea20ea4">55</a>.</li>
 </ul></li>
 <li>It may be more useful to compare steady-state behaviors
 <ul class="org-ul">
@@ -12504,7 +12520,7 @@ plt.close(<span style="color: #CC9393;">"all"</span>)
 </code></pre>
 </div>
 
-<pre class="example" id="org6e78f0e">
+<pre class="example" id="org7cf56d5">
 
 Comparison with thermal density matrix
 --------------------------------------
@@ -12522,34 +12538,34 @@ Thermal density matrix  : 300.000 K
 Lindblad steady state   : 300.000 K
 
 
-Code executed at 2026-11-30 17:05:28.404431
+Code executed at 2026-12-02 09:34:49.630362
 </pre></li>
 </ul></li>
 </ul>
 <details><summary>Show/hide code ...</summary>
 
-<div id="org49c7964" class="figure">
+<div id="orge3a3624" class="figure">
 <p><img src="img/qho_qutip-closed-vs-thermalization-position-dynamics.png" alt="qho_qutip-closed-vs-thermalization-position-dynamics.png" />
 </p>
 <p><span class="figure-number">Figure 56: </span>Closed and open dynamics are calculated in qutip as validation: do we get dynamics comparable to our previous model done using my custom code?</p>
 </div>
 
 
-<div id="org2bbe374" class="figure">
+<div id="orgf35d33b" class="figure">
 <p><img src="img/qho_qutip-closed-vs-thermalization-energy-dynamics.png" alt="qho_qutip-closed-vs-thermalization-energy-dynamics.png" />
 </p>
 <p><span class="figure-number">Figure 57: </span>Closed and open dynamics are calculated in <code>qutip</code>, and the probability distribution is plotted over energy as as validation: do we get dynamics comparable to our previous model done using my custom code?</p>
 </div>
 </details>
 
-<div id="orgeebb824" class="figure">
+<div id="orge1809bf" class="figure">
 <p><img src="img/qho_qutip_relaxation_vs_thermalization_vs_thermal_position.png" alt="qho_qutip_relaxation_vs_thermalization_vs_thermal_position.png" />
 </p>
 <p><span class="figure-number">Figure 58: </span>The probability distribution over position of the steady-state density matrix from thermalization is compared to that of the thermal steady-state density matrix.</p>
 </div>
 
 
-<div id="orgd3aa2f5" class="figure">
+<div id="org18da7b1" class="figure">
 <p><img src="img/qho_qutip_relaxation_vs_thermalization_vs_thermal_energy.png" alt="qho_qutip_relaxation_vs_thermalization_vs_thermal_energy.png" />
 </p>
 <p><span class="figure-number">Figure 59: </span>The probability distribution over energy of the steady-state density matrix from relaxation is compared to that of thermalization as well as that of the thermal steady-state density matrix.</p>
@@ -12592,7 +12608,7 @@ and the quantum harmonic oscillator
 The Hamiltonian for this system may be written as
 </p>
 \begin{equation}
-\label{org92dc51d}
+\label{org5f4c5cc}
 \hat{H}=\hat{H}_{e}\otimes\hat{I}_{v}+\hat{H}_{ev}+\hat{I}_{e}\otimes\hat{H}_{v}
 \end{equation}
 <ul class="org-ul">
@@ -12602,7 +12618,7 @@ the isolated electron, which we will write here as
 </p>
 
 \begin{equation}
-\label{org7fb86e3}
+\label{org58020d0}
 \hat{H}_{e}=-\gamma\hat{\sigma}_{x}+\frac{\Delta}{2}\hat{\sigma}_{z}
 \end{equation}
 <ul class="org-ul">
@@ -12614,7 +12630,7 @@ the isolated electron, which we will write here as
 \(\hat{H}_{v}\) is the vibronic (QHO) Hamiltonian
 </p>
 \begin{equation}
-\label{org9d59999}
+\label{orgd744003}
 \hat{H}_{v}=-\frac{\hbar^{2}}{2m}\frac{d^{2}}{dQ^{2}}+\frac{1}{2}m\omega^{2}Q^{2}=\frac{\hat{P}_{Q}}{2m}+\frac{1}{2}m\omega^{2}\hat{Q}^{2}+\hbar\omega\left(\hat{a}_{Q}^{\dagger}\hat{a}_{Q}+\frac{1}{2}\hat{I}_{v}\right)
 \end{equation}
 <p>
@@ -12637,7 +12653,7 @@ interaction is linear in both \(\hat{\sigma}_{z}\) and
 </p>
 
 \begin{equation}
-\label{org30f99db}
+\label{orgd87e88a}
 \hat{H}_{ev}=\frac{g_{ev}}{2}\hat{\sigma}_{z}\otimes\hat{Q},
 \end{equation}
 <p>
@@ -12655,7 +12671,7 @@ electron transfer affects the geometry of the molecule
 </ul></li>
 </ul></li>
 <li>In Equation
-\eqref{org92dc51d},
+\eqref{org5f4c5cc},
 it is explicit that we exand both the Hamiltonian \(\hat{H}_{e}\)
 for the two-dimensional electronic state and the Hamiltonian
 \(\hat{H}_{v}\) for and \(N\)-dimensional oscillator to a larger
@@ -12663,15 +12679,15 @@ Hilbert space of dimension \(2N\)</li>
 <li><p>
 It is customary in the literature to omit the identity operators
 from Equation
-\eqref{org92dc51d}
+\eqref{org5f4c5cc}
 leaving them implicit rather than explicit, so that we rewrite
 Equation
-\eqref{org92dc51d}
+\eqref{org5f4c5cc}
 as
 </p>
 
 \begin{equation}
-\label{org3ef9660}
+\label{org3094910}
 \hat{H}=\hat{H}_{e}+\hat{H}_{ev}+\hat{H}_{v}=-\gamma\hat{\sigma}_{x}+\frac{\Delta}{2}\hat{\sigma}_{z}+\frac{g_{ev}}{2}\hat{\sigma}_{z}\otimes\hat{Q}+\frac{\hat{P}_{Q}}{2m}+\frac{1}{2}m\omega^{2}\hat{Q}^{2}
 \end{equation}</li>
 </ul></li>
@@ -12681,7 +12697,7 @@ as
 <div id="outline-container-the-statics-of-an-electronvibron-qca-cell" class="outline-3">
 <h3 id="the-statics-of-an-electronvibron-qca-cell"><span class="section-number-3">9.2.</span> The Statics of an Electron+vibron QCA cell</h3>
 <div class="outline-text-3" id="text-the-statics-of-an-electronvibron-qca-cell">
-<div class="note" id="org76dd739">
+<div class="note" id="org9d74adf">
 <p>
 <b>Exercise 9.1</b>
 Calculate the ground state for a driven QCA molecule, including the
@@ -12692,7 +12708,7 @@ configuration.
 <details><summary>Show/hide solution ...</summary>
 <p>
 The following code provides a solution, with results shown in Figure
-<a href="#org7dc1528">60</a>.
+<a href="#org3b103fb">60</a>.
 </p>
 <div class="org-src-container">
 <pre class="src src-python"><code><span style="color: #F0DFAF; font-weight: bold;">import</span> datetime <span style="color: #F0DFAF; font-weight: bold;">as</span> dt
@@ -12877,11 +12893,11 @@ Driver polarization: -1; target polarization: 0.993
 
 [[./img/driven_electron_vibron_distrib.png]]
 
-Code executed at 2026-11-30 17:05:28.683794
+Code executed at 2026-12-02 09:34:49.906298
 </pre>
 
 
-<div id="org7dc1528" class="figure">
+<div id="org3b103fb" class="figure">
 <p><img src="img/driven_electron_vibron_distrib.png" alt="driven_electron_vibron_distrib.png" />
 </p>
 <p><span class="figure-number">Figure 60: </span>Dynamics calculated using the Lindblad equation reflect damping and dissipation. (a) The QHO modeled using the quantum Liouville equation behaves as a closed-system, in which oscillations persist forever. In the case of Lindblad evolution, however, damping is evident as oscillations decrease in amplitude with time. (b) In the energy basis, Liouvillian evolution conserves energy, but an exponential decrease in energy is evident in the open system modeled using the Lindblad equation.</p>
@@ -12899,7 +12915,7 @@ it to one side of \(Q=0\)</li>
 and causes the opposite response in the molecular bonds</li>
 </ul></li>
 </ul>
-<div class="note" id="orgc0fc686">
+<div class="note" id="orgd089aa1">
 <p>
 <b>Exercise 9.2</b>
 Calculate the cell-cell response for a driven QCA molecule, including
@@ -12909,7 +12925,7 @@ cell without any molecular vibrations.
 <details><summary>Show/hide solution ...</summary>
 <p>
 The following code provides a solution, shown in Figure
-<a href="#org53fee87">61</a>.
+<a href="#orgd827b5b">61</a>.
 </p>
 <div class="org-src-container">
 <pre class="src src-python"><code>
@@ -13065,11 +13081,11 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 
 [[./img/driven_electron_vibron_cell-cell-pol.png]]
 
-Code executed at 2026-11-30 17:05:31.404063
+Code executed at 2026-12-02 09:34:52.671186
 </pre>
 
 
-<div id="org53fee87" class="figure">
+<div id="orgd827b5b" class="figure">
 <p><img src="img/driven_electron_vibron_cell-cell-pol.png" alt="driven_electron_vibron_cell-cell-pol.png" />
 </p>
 <p><span class="figure-number">Figure 61: </span>Electron-vibron coupling enhances the cell-cell response. This is done through a phenomena called the self-trapping of charge. The reorganization of atoms due to the electron transfer enhances the trapping of charge on a dot, leading to better localization and a stronger polarization response.</p>
@@ -13082,7 +13098,7 @@ Code executed at 2026-11-30 17:05:31.404063
 <div id="outline-container-dynamics-a-driven-cell-with-an-abrupt-driver-switch" class="outline-3">
 <h3 id="dynamics-a-driven-cell-with-an-abrupt-driver-switch"><span class="section-number-3">9.3.</span> Dynamics: A Driven Cell with an Abrupt Driver Switch</h3>
 <div class="outline-text-3" id="text-dynamics-a-driven-cell-with-an-abrupt-driver-switch">
-<div class="note" id="orgb21b7c7">
+<div class="note" id="orga574885">
 <p>
 <b>Exercise 9.3</b>
 Let us prepare a target cell by setting a nearby a driver cell to have
@@ -13093,35 +13109,35 @@ time for \(t>0\) if at \(t=0,\) the driver state is abruptly switched to
 \(P_{\text{drv}}\left(t>0\right)=-1\). The initial preparation and the
 abrupt driver switch at \(t=0\), and the final configuration are shown
 in Figures
-<a href="#orgb0689a1">62</a>-<a href="#orgce4900a">64</a>.
+<a href="#org360e75a">62</a>-<a href="#org1aa95d6">64</a>.
 In more detail:
 </p>
 <ol class="org-ol">
 <li>The driver is set to state \(P_{drv}=-1\) in order to prepare a
 vibronic QCA cell to be in state \(\ket{0}\) with \(P=1\), as shown
 in Figure
-<a href="#orgb0689a1">62</a>. The
+<a href="#org360e75a">62</a>. The
 vibronic QCA cell is relaxed close to its ground state.</li>
 <li>At \(t=0,\) the driver is abruptly switched to \(P_{drv}=1\). This
 injects a kink of energy into the system, exciting the target cell by
 \(E_{k}\). See Figure
-<a href="#org8b611ae">63</a> What
+<a href="#org70c19e8">63</a> What
 happens next (\(t>0^{+}\))?</li>
 <li><p>
 After a long time, the electron has transferred to the other dot, and
 the QCA has achieved a lower-energy configuration by releasing energy
 to the environment as heat. The final configuration is shown in
 Figure
-<a href="#orgce4900a">64</a>.
+<a href="#org1aa95d6">64</a>.
 </p>
 
-<div id="orgb0689a1" class="figure">
+<div id="org360e75a" class="figure">
 <p><img src="img/inset_driven_dqd_-1_1.png" alt="inset_driven_dqd_-1_1.png" />
 </p>
 <p><span class="figure-number">Figure 62: </span>\(t<0\)</p>
 </div>
 
-<div id="org8b611ae" class="figure">
+<div id="org70c19e8" class="figure">
 <p><img src="img/inset_driven_dqd_1_1.png" alt="inset_driven_dqd_1_1.png" />
 </p>
 <p><span class="figure-number">Figure 63: </span>\(t=0^{+}\)</p>
@@ -13129,7 +13145,7 @@ Figure
 </ol>
 <div class="org-center">
 
-<div id="orgce4900a" class="figure">
+<div id="org1aa95d6" class="figure">
 <p><img src="img/inset_driven_dqd_1_-1.png" alt="inset_driven_dqd_1_-1.png" />
 </p>
 <p><span class="figure-number">Figure 64: </span>\(t\rightarrow\infty\)</p>
@@ -13139,7 +13155,7 @@ Figure
 <details><summary>Show/hide solution ...</summary>
 <p>
 The following code provides a solution, shown in Figure
-<a href="#orgd6fd2fa">65</a>.
+<a href="#org7a58e21">65</a>.
 </p>
 <div class="org-src-container">
 <pre class="src src-python"><code>
@@ -13299,7 +13315,7 @@ plt.close(<span style="color: #CC9393;">"all"</span>)
 </pre>
 
 
-<div id="orgd6fd2fa" class="figure">
+<div id="org7a58e21" class="figure">
 <p><img src="img/driven_electron_vibron_cell-cell-pol.png" alt="driven_electron_vibron_cell-cell-pol.png" />
 </p>
 <p><span class="figure-number">Figure 65: </span>Electron-vibron coupling enhances the cell-cell response. This is done through a phenomena called the self-trapping of charge. The reorganization of atoms due to the electron transfer enhances the trapping of charge on a dot, leading to better localization and a stronger polarization response.</p>
@@ -13318,7 +13334,7 @@ plt.close(<span style="color: #CC9393;">"all"</span>)
 hybrid optimization can provide an advantage over classical
 approaches, we need to discuss computational complexity classes</li>
 </ul>
-<div class="note" id="orgfed19a4">
+<div class="note" id="org26d46fc">
 <p>
 <b>Theorem 3.1</b>: (Euler's Theorem) A connected graph contains an Euler
 cycle if and
@@ -13523,27 +13539,27 @@ state reveal approximate solutions to the optimization problem.</li>
 </ol>
 
 
-<div id="orge1a6591" class="figure">
+<div id="orgb30fe3b" class="figure">
 <p><img src="img/qaoa_circuit_v1_rx_gates_annotated.png" alt="qaoa_circuit_v1_rx_gates_annotated.png" />
 </p>
 <p><span class="figure-number">Figure 66: </span>The QAOA process is a hybrid quantum-classical algorithm.</p>
 </div>
 
 <ul class="org-ul">
-<li>The QAOA process is illustrated in Figure <a href="#orge1a6591">66</a>.
+<li>The QAOA process is illustrated in Figure <a href="#orgb30fe3b">66</a>.
 <ul class="org-ul">
 <li>QAOA is a hybrid process, meaning that it involves a quantum
-computer (upper portion of Figure <a href="#orge1a6591">66</a>) working
+computer (upper portion of Figure <a href="#orgb30fe3b">66</a>) working
 with a classical computer (lower portion of Figure
-<a href="#orge1a6591">66</a>).</li>
+<a href="#orgb30fe3b">66</a>).</li>
 <li>In the quantum computer, we complete a QAOA iteration, as follows:
 <ul class="org-ul">
 <li>Start with the state \(\ket{0}\ket{0}\cdots\ket{0}\ket{0}\) on all
-qubits (marked "A" in Figure <a href="#orge1a6591">66</a>)</li>
+qubits (marked "A" in Figure <a href="#orgb30fe3b">66</a>)</li>
 <li>Apply a \(\mathbf{H}\) gate to each qubit to transform
 \(\ket{0}\ket{0}\cdots\ket{0}\ket{0}\) to
 \(\ket{+}\ket{+}\cdots\ket{+}\ket{+}\) (marked "B" in Figure
-<a href="#orge1a6591">66</a>). This is an equal superposition of all
+<a href="#orgb30fe3b">66</a>). This is an equal superposition of all
 possible bit strings
 \(\left\{ 00\cdots000,00\cdots001,00\cdots010,00\cdots011,\ldots,11\cdots110,11\cdots111\right\}\)
 <ul class="org-ul">
@@ -13562,7 +13578,7 @@ used</li>
 \(\left(\gamma_{1},\alpha_{1}\right),\left(\gamma_{2},\alpha_{2}\right),\ldots,\left(\gamma_{p},\alpha_{p}\right)\)</li>
 <li>The output of the \(p\) QAOA layers is a state \(\ket{\Psi}\),
 which encodes a solution to the problem ("C" in Figure
-<a href="#orge1a6591">66</a>)</li>
+<a href="#orgb30fe3b">66</a>)</li>
 </ul></li>
 <li>Then, we take measurements on \(\ket{\Psi}\) to estimate the
 expectation value of the cost Hamiltonian for state
@@ -13649,7 +13665,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </div>
 
 
-<div id="org297bbb6" class="figure">
+<div id="orgcd031ea" class="figure">
 <p><img src="img/graph-4-node-pennylane.png" alt="graph-4-node-pennylane.png" />
 </p>
 <p><span class="figure-number">Figure 67: </span>This is a four-node graph for which we wish to find a minimum cover.</p>
@@ -13669,7 +13685,7 @@ Cost Hamiltonian 0.75 * (Z(0) @ Z(1)) + 0.75 * Z(0) + 0.75 * Z(1) + 0.75 * (Z(0)
 Mixer Hamiltonian 1 * X(0) + 1 * X(1) + 1 * X(2) + 1 * X(3)
 </pre>
 
-<div class="note" id="org9442bf7">
+<div class="note" id="orgd313424">
 <p>
 <b>How does the Cost Hamiltonian Work?</b>
 </p>
@@ -13959,7 +13975,7 @@ of an edge are energetically favored (have lower energy)</li>
 
 </div>
 
-<div class="note" id="org291943d">
+<div class="note" id="orgc8d803f">
 <p>
 <b>How does the Mixer Hamiltonian Work?</b>
 </p>
@@ -14107,7 +14123,7 @@ simulator:</li>
 </div>
 
 <pre class="example">
-Established optimizer: &lt;pennylane.optimize.gradient_descent.GradientDescentOptimizer object at 0x132a99950&gt;
+Established optimizer: &lt;pennylane.optimize.gradient_descent.GradientDescentOptimizer object at 0x115d5dd50&gt;
 </pre>
 
 <ul class="org-ul">
@@ -14204,7 +14220,7 @@ Similarly, \(10=1010\), represents the set of nodes
 </p>
 
 
-<div id="orgee2a098" class="figure">
+<div id="org72bdbd3" class="figure">
 <p><img src="img/pennylane-QAOA-probabilities.png" alt="pennylane-QAOA-probabilities.png" />
 </p>
 <p><span class="figure-number">Figure 68: </span>Pennylane QAOA finds the minimum cover for the four-node graph.</p>
@@ -14270,7 +14286,7 @@ optimal solution
 Generally, this Hamiltonian has both quadratic and linear terms:
 </p>
 \begin{equation}
-\label{orgda021b0}
+\label{orgd5851d4}
 \hat{H}_{C}=\sum_{ij}Q_{ij}Z_{i}Z_{j}+\sum_{i}b_{i}Z_{i}
 \end{equation}</li>
 <li>For the unweighted max-cut problem considered here
@@ -14278,17 +14294,17 @@ Generally, this Hamiltonian has both quadratic and linear terms:
 <li>the linear coefficients vanish \(\left(b_{i}=0\right)\), and</li>
 <li><p>
 the edge weights \(Q_{ij}=1\), so that Equation
-\eqref{orgda021b0}
+\eqref{orgd5851d4}
 reduces to
 </p>
 
 \begin{equation}
-\label{orgc133567}
+\label{orge840c6e}
 \hat{H}_{C}=\sum_{ij}Z_{i}Z_{j}
 \end{equation}</li>
 </ul></li>
 <li>The more general Equation
-\eqref{orgda021b0}
+\eqref{orgd5851d4}
 would be needed for weighted graphs or other QUBO-expressible
 problems</li>
 </ul></li>
@@ -14374,7 +14390,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </div>
 
 
-<div id="orgdc42e5f" class="figure">
+<div id="orgcc6eb46" class="figure">
 <p><img src="img/graph-5-node-qiskit.png" alt="graph-5-node-qiskit.png" />
 </p>
 <p><span class="figure-number">Figure 69: </span>This is a five-node graph for which we wish to find a max-cut solution.</p>
@@ -14438,7 +14454,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </div>
 
 
-<div id="orgeb28074" class="figure">
+<div id="orgdce2b7f" class="figure">
 <p><img src="img/QAOA-ansatz-qiskit.png" alt="QAOA-ansatz-qiskit.png" />
 </p>
 <p><span class="figure-number">Figure 70: </span>This is a QAOA ansatz for a five-node max-cut problem.</p>
@@ -14492,7 +14508,7 @@ plt.close(<span style="color: #CC9393;">'all'</span>)
 </div>
 
 
-<div id="org3f7a242" class="figure">
+<div id="org1049175" class="figure">
 <p><img src="img/QAOA-ansatz-qiskit.png" alt="QAOA-ansatz-qiskit.png" />
 </p>
 <p><span class="figure-number">Figure 71: </span>This is a QAOA ansatz for a five-node max-cut problem.</p>
@@ -15364,7 +15380,7 @@ Examples of additional string indexing are shown here
 </code></pre>
 </div>
 
-<pre class="example" id="org9880b7a">
+<pre class="example" id="orge86345a">
 X contains 11 characters.
 
 The first letter of X is "h".
@@ -15580,7 +15596,7 @@ print the elements of the list:
 </code></pre>
 </div>
 
-<pre class="example" id="orgf5bd513">
+<pre class="example" id="orgfbcff8b">
   Element:
     1
   Element:
@@ -15913,7 +15929,7 @@ square(z)
 </code></pre>
 </div>
 
-<pre class="example" id="org16f995b">
+<pre class="example" id="orgbfff05e">
 7 squared is 49.
 
 Now, let us use square in a FOR loop:
@@ -16103,7 +16119,7 @@ The following Person class has two attributes. These are defined in the
 </div>
 
 <pre class="example">
-&lt;__main__.Person object at 0x102f05090&gt;
+&lt;__main__.Person object at 0x100da8f50&gt;
 Ricky
 23
 </pre>
@@ -16160,7 +16176,7 @@ I am Ricky, and I'm 23 years old.
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: Blair</p>
-<p class="date">Created: 2026-11-30 Mon 17:06</p>
+<p class="date">Created: 2026-12-02 Wed 09:35</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>
